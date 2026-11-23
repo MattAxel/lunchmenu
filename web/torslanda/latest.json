@@ -1,6 +1,6 @@
 {
   "week": "2026-W48",
-  "generated": "2026-11-23T09:28:29",
+  "generated": "2026-11-23T17:25:27",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -786,15 +786,6 @@
       ]
     },
     {
-      "name": "Sockermajas",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.facebook.com/sockermajas/",
-      "days": [],
-      "error": "Ingen LUNCHMENY V.48 publicerad än (2 senaste bildinlägg kontrollerade)",
-      "not_published": true
-    },
-    {
       "name": "Kalimera",
       "area": "Amhult",
       "region": "torslanda",
@@ -966,6 +957,15 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Sockermajas",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.facebook.com/sockermajas/",
+      "days": [],
+      "error": "Ingen LUNCHMENY V.48 publicerad än (2 senaste bildinlägg kontrollerade)",
+      "not_published": true
     }
   ]
 }
