@@ -1,6 +1,6 @@
 {
   "week": "2026-W48",
-  "generated": "2026-11-23T08:33:14",
+  "generated": "2026-11-23T09:28:29",
   "restaurants": [
     {
       "name": "Björkmans Skafferi",
@@ -854,9 +854,64 @@
       "area": "Platinan",
       "region": "platinan",
       "url": "https://ahlstromskonditori.se/",
-      "days": [],
-      "manual": true,
-      "not_published": true
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Blomkål och purjolökssoppa"
+            },
+            {
+              "name": "Veckans varma: Grillad levain med tomat och mozzarella"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Blomkål och purjolökssoppa"
+            },
+            {
+              "name": "Veckans varma: Grillad levain med tomat och mozzarella"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Blomkål och purjolökssoppa"
+            },
+            {
+              "name": "Veckans varma: Grillad levain med tomat och mozzarella"
+            }
+          ]
+        },
+        {
+          "day": "Torsdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Blomkål och purjolökssoppa"
+            },
+            {
+              "name": "Veckans varma: Grillad levain med tomat och mozzarella"
+            }
+          ]
+        },
+        {
+          "day": "Fredag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Blomkål och purjolökssoppa"
+            },
+            {
+              "name": "Veckans varma: Grillad levain med tomat och mozzarella"
+            }
+          ]
+        }
+      ],
+      "manual": true
     }
   ]
 }
