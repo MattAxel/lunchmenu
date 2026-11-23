@@ -1,6 +1,6 @@
 {
-  "week": "2026-W47",
-  "generated": "2026-11-17T12:08:48",
+  "week": "2026-W48",
+  "generated": "2026-11-23T08:33:14",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -12,15 +12,15 @@
           "day": "Måndag",
           "dishes": [
             {
-              "name": "Dagens fisk är panerad och serveras med kallsås, potatis.",
+              "name": "Dagens fisk är panerad och serveras med kallsås, potatis. (Tallriksservering på fiskrätten)",
               "price": "159 kr"
             },
             {
-              "name": "Köttfärsgratäng serveras med chipotlekräm. (GF)",
+              "name": "Korvstroganoff serveras med jasminris. (GF)",
               "price": "145 kr"
             },
             {
-              "name": "Veckans vegetariska: Vego schnitzel med potatis, gröna ärtor, bearnaisesås.",
+              "name": "Veckans vegetariska: Vegobullar serveras med brunsås, potatis, lingon. (GF)",
               "price": "145 kr"
             }
           ]
@@ -37,11 +37,11 @@
               "price": "145 kr"
             },
             {
-              "name": "Dagens fisk är pocherad och serveras med pepparrotssås, potatis. (GF)",
+              "name": "Dagens fisk är pocherad och serveras med dillsås, potatis. (GF)",
               "price": "145 kr"
             },
             {
-              "name": "Veckans vegetariska: Vego schnitzel med potatis, gröna ärtor, bearnaisesås.",
+              "name": "Veckans vegetariska: Vegobullar serveras med brunsås, potatis, lingon. (GF)",
               "price": "145 kr"
             }
           ]
@@ -50,7 +50,7 @@
           "day": "Onsdag",
           "dishes": [
             {
-              "name": "Pesto kyckling serveras med pasta.",
+              "name": "Köttbullar serveras med brunsås, potatismos, lingon.",
               "price": "145 kr"
             },
             {
@@ -58,7 +58,7 @@
               "price": "145 kr"
             },
             {
-              "name": "Veckans vegetariska: Vego schnitzel med potatis, gröna ärtor, bearnaisesås.",
+              "name": "Veckans vegetariska: Vegobullar serveras med brunsås, potatis, lingon. (GF)",
               "price": "145 kr"
             }
           ]
@@ -83,7 +83,7 @@
               "price": "145 kr"
             },
             {
-              "name": "Veckans vegetariska: Vego ärtsoppa",
+              "name": "Veckans vegetariska: vego Ärtsoppa",
               "price": "145 kr"
             }
           ]
@@ -92,7 +92,7 @@
           "day": "Fredag",
           "dishes": [
             {
-              "name": "Fläskschnitzel serveras med stekt potatis, gröna ärtor, bearnaisesås.",
+              "name": "Fläskfilé serveras med pepparsås, rotfrukter/potatis.",
               "price": "145 kr"
             },
             {
@@ -101,11 +101,84 @@
             },
             {
               "name": "Efterrätt.",
-              "price": "145 kr"
+              "price": null
             },
             {
-              "name": "Veckans vegetariska: Vego schnitzel med potatis, gröna ärtor, bearnaisesås.",
+              "name": "Veckans vegetariska: Vegobullar serveras med brunsås, potatis, lingon. (GF)",
               "price": "145 kr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bryggan",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Kött: Gräddstuvad pyttipanna, syrade betor, stekt ägg, krispig lök",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Havetswallenbergare, potatispuré, räkor, brynt smör, rårörda lingon",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Kött: Stekt rimmat fläsk med raggmunk, rårörda lingon, alt, löksås, koktpotatis",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Smörstekt panerad spätta, potatispure, bryntsmör, kapris, räkor, betor",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Kött: Gulaschgryta på högrev, kokt potatis, creme fraiche, brynt smör krutonger",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Misobakad lax, kokt potatis, skagenröra, syrad silverlök",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Torsdag",
+          "dishes": [
+            {
+              "name": "Kött: Kålpudding på kalvfärs, koktpotatis, gräddsås, rårörda lingon, pressgurka",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Pocherad kolja, koktpotatis, blomkålspuré, vitvinsås, krisp, dillolja",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Fredag",
+          "dishes": [
+            {
+              "name": "Kött: Kalvschnitzel, örtrostad amandinepotatis, kaprissmör, rödvinsås, gröna ärter",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Varmröktlax, örtrostad amandinepotatis, dillmayo, räkor, fänkål",
+              "price": "139 kr"
             }
           ]
         }
@@ -254,19 +327,19 @@
           "day": "Måndag",
           "dishes": [
             {
-              "name": "Kött: \"Jaimaican Jerk\" fläskfilé med grova kryddiga pommes, sourcreamdipp, färsk tomat -mangosalsa och örtsallad",
+              "name": "Kött: Husets höstiga köttbullar med en mustig svampsås, potatispuré, pressgurka, lingon och timjan",
               "price": "120 kr"
             },
             {
-              "name": "Asiatisk: Kinesisk \"General Tso´s chicken\" med ris, chili, böngroddar, sesam och salladslök",
+              "name": "Asiatisk: Kinesisk lättfriterad kyckling(stark) med en het tomat -chili sojasås, wokade grönsaker, ris, sesam och salladslök",
               "price": "120 kr"
             },
             {
-              "name": "Pasta: Krämig kycklingpasta med soltorkad tomat, chili, basilika, vitt vin, grädde, färskriven parmesan och örtsallad",
+              "name": "Pasta: \"Chicken Alfredo\" med linguiniepasta, pestoolja, färskriven parmesan och örtsallad",
               "price": "120 kr"
             },
             {
-              "name": "Vegetarisk: Krämig pasta Funghi med linguinipasta, portabello, champinjon, ostronskivling, pesto och rikligt med färskriven parmesan",
+              "name": "Vegetarisk: 10 krispiga vårrullar med sweet chilisås, sojadipp, grönsallad, ris och salladslök",
               "price": "120 kr"
             }
           ]
@@ -275,19 +348,19 @@
           "day": "Tisdag",
           "dishes": [
             {
-              "name": "Kött: Dansk sjömansbiff med potatispuré, en mustig löksky, 3 x lök, betor, picklad gurka och persilja",
+              "name": "Kött: Schnitzel med brynt potatis, rödvinsreduktion, gröna ärtor, citruskräm, kapris, citron och timjan",
               "price": "120 kr"
             },
             {
-              "name": "Fisk: Vänder dagens fångst i ströbröd och steks gyllene, med en remouladsås, smörvända ärtor, kokt potatis, citron och dill",
+              "name": "Fisk: Vänder dagens fångst i ströbröd och steker den gyllene, med en kall dill -romsås, kokt potatis, smörvända ärtor, citron och dill",
               "price": "120 kr"
             },
             {
-              "name": "Asiatisk: Thailändska stekta nudlar med kyckling, grönsaker, chili, hackade nötter, böngroddar, en het fisksås-chilidipp och koriander(valfritt)",
+              "name": "Asiatisk: Thailändskt stekt kycklingbröst med grön het curry, wokade grönsaker, ris och salladslök",
               "price": "120 kr"
             },
             {
-              "name": "Vegetarisk: Krämig pasta Funghi med linguinipasta, portabello, champinjon, ostronskivling, pesto och rikligt med färskriven parmesan",
+              "name": "Vegetarisk: 10 krispiga vårrullar med sweet chilisås, sojadipp, grönsallad, ris och salladslök",
               "price": "120 kr"
             }
           ]
@@ -296,19 +369,19 @@
           "day": "Onsdag",
           "dishes": [
             {
-              "name": "Kött: Lasagne Al Forno av nötfärs, med en krämig ostsås, tomat -basilikasallad samt gröna blad",
+              "name": "Kött: Kolgrillad kycklingfilé med en krämig potatisgratäng, fyllig örtsky, bakad morot, paprikacreme och örtsallad",
               "price": "120 kr"
             },
             {
-              "name": "Fisk: Pankopanerar och friterar dagens fångst, med en kall tartarsås, kokt potatis, fräsch citronettsallad, citron och dill",
+              "name": "Fisk: Pankofriterad fiskfilé med en kall lime -chilisås, ljummen ärtsallad, kokt potatis, citron och dill",
               "price": "120 kr"
             },
             {
-              "name": "Asiatisk: Thailändsk massamancurry med stekt kycklingbröst, wokade grönsaker, ris och salladslök",
+              "name": "Asiatisk: Koreanska \"Hot chicken noodles\" med grönsaker, het koreansk BBQ-sås, ingefärsdipp, hackade nötter och koriander(kan fås utan)",
               "price": "120 kr"
             },
             {
-              "name": "Vegetarisk: Krämig pasta Funghi med linguinipasta, portabello, champinjon, ostronskivling, pesto och rikligt med färskriven parmesan",
+              "name": "Vegetarisk: 10 krispiga vårrullar med sweet chilisås, sojadipp, grönsallad, ris och salladslök",
               "price": "120 kr"
             }
           ]
@@ -317,7 +390,7 @@
           "day": "Torsdag",
           "dishes": [
             {
-              "name": "Kött: Huset tolkar Flygande jakob, grillat kycklingbröst, ris, gräddig chilisås, jordnötter, banan, chutney, bacon(kan väljas utan) och gröna blad",
+              "name": "Kött: American pulled pork med en rökig BBQ-sås, grova kyddiga pommes, coleslaw smaksatt med chili och äpple, picklad gurka och gröna blad",
               "price": "120 kr"
             },
             {
@@ -325,11 +398,11 @@
               "price": "120 kr"
             },
             {
-              "name": "Asiatisk: Japansk Yakiniku av tunnskivad entrecoté med teriyakisås, wokade grönsaker, ris, sesam och salladslök",
+              "name": "Asiatisk: Kinesisk garlic fried rice med kyckling, skinka, grönsaker, ägg, en het chilisås, lök och sesam",
               "price": "120 kr"
             },
             {
-              "name": "Vegetarisk: Krämig pasta Funghi med linguinipasta, portabello, champinjon, ostronskivling, pesto och rikligt med färskriven parmesan",
+              "name": "Vegetarisk: 10 krispiga vårrullar med sweet chilisås, sojadipp, grönsallad, ris och salladslök",
               "price": "120 kr"
             }
           ]
@@ -338,19 +411,19 @@
           "day": "Fredag",
           "dishes": [
             {
-              "name": "Kött: Entrecote med 3x pepparsås, grova kryddiga pommes, pico de gallo, chimichurri och örtsallad",
+              "name": "Kött: Pepparstekt ryggbiff med en peppar -vitlöksbearnaise, kryddiga klyftpotatis, pico de gallo, chimichurri, krispig rotsak och gröna blad",
               "price": "120 kr"
             },
             {
-              "name": "Fisk: Lättrimmad och halstrad laxfilé med dillhollandaise, betor, syrlig gurka, kokt potatis, citron och dill",
+              "name": "Fisk: Färskost -spenatöverbakad fiskfilé med en mustig hummersås, citronettsallad, dillpotatis, citron och dill",
               "price": "120 kr"
             },
             {
-              "name": "Asiatisk: Koreansk \"Beef over rice\" med picklade grönsaker, koreansk het BBQ-sås, hackade nötter, ingefärsdipp och korinder(valfritt)",
+              "name": "Asiatisk: Japansk \"Crispy chicken bowl\" med ris, mango -chilisås, picklade grönsaker, mango, pokesås, lök och sesam",
               "price": "120 kr"
             },
             {
-              "name": "Vegetarisk: Krämig pasta Funghi med linguinipasta, portabello, champinjon, ostronskivling, pesto och rikligt med färskriven parmesan",
+              "name": "Vegetarisk: 10 krispiga vårrullar med sweet chilisås, sojadipp, grönsallad, ris och salladslök",
               "price": "120 kr"
             }
           ]
@@ -367,23 +440,23 @@
           "day": "Måndag",
           "dishes": [
             {
-              "name": "Köttbullar med brunsås, lingonsylt, potatismos",
+              "name": "Kalvfärsbiff med grönpepparsås, lingonsylt, potatismos",
               "price": "135 kr"
             },
             {
-              "name": "Ugnsgratinerad falukorv med senapssås, potatismos",
+              "name": "Grillad fläskkarré med skysås, äpplemos, kokt potatis",
               "price": "135 kr"
             },
             {
-              "name": "Veckans pasta: Tortellini med krämig sås, bacon, broccoli, riven ost",
+              "name": "Veckans pasta: Husets lasagne med ostsås",
               "price": "135 kr"
             },
             {
-              "name": "Veckans sallad: Ädelost med päron, bacon, valnötter, honung, balsamico",
+              "name": "Veckans sallad: Ceasarsallad med kyckling, bacon, krutonger, riven ost",
               "price": "135 kr"
             },
             {
-              "name": "Veckans fisk: Stekt panerad spättafile med skagenröra, kokt potatis",
+              "name": "Veckans fisk: Husets fiskgryta med ris (lax, sej, räkor)",
               "price": "135 kr"
             },
             {
@@ -391,7 +464,7 @@
               "price": "160 kr"
             },
             {
-              "name": "Veggie: Quornkyckling med stekta grönsaker, sambalchilisås, ris",
+              "name": "Veggie: Halloumiburgare med chilimajo, sallad, tomat, picklad lök, aioli, pommes frites",
               "price": "140 kr"
             }
           ]
@@ -400,7 +473,7 @@
           "day": "Tisdag",
           "dishes": [
             {
-              "name": "Lammstek med rosmarinsås, potatisgratäng",
+              "name": "Oxstek med rödvinsås, vinbärsgele, potatisgratäng",
               "price": "135 kr"
             },
             {
@@ -408,15 +481,15 @@
               "price": "135 kr"
             },
             {
-              "name": "Veckans pasta: Tortellini med krämig sås, bacon, broccoli, riven ost",
+              "name": "Veckans pasta: Husets lasagne med ostsås",
               "price": "135 kr"
             },
             {
-              "name": "Veckans sallad: Ädelost med päron, bacon, valnötter, honung, balsamico",
+              "name": "Veckans sallad: Ceasarsallad med kyckling, bacon, krutonger, riven ost",
               "price": "135 kr"
             },
             {
-              "name": "Veckans fisk: Stekt panerad spättafile med skagenröra, kokt potatis",
+              "name": "Veckans fisk: Husets fiskgryta med ris (lax, sej, räkor)",
               "price": "135 kr"
             },
             {
@@ -424,7 +497,7 @@
               "price": "160 kr"
             },
             {
-              "name": "Veggie: Quornkyckling med stekta grönsaker, sambalchilisås, ris",
+              "name": "Veggie: Halloumiburgare med chilimajo, sallad, tomat, picklad lök, aioli, pommes frites",
               "price": "140 kr"
             }
           ]
@@ -433,23 +506,23 @@
           "day": "Onsdag",
           "dishes": [
             {
-              "name": "Biffstek med stekt lök, stekt potatis, rödvinsås",
+              "name": "Pannbiff med brunsås, lingonsylt, potastismos",
               "price": "135 kr"
             },
             {
-              "name": "Baconlindad kycklingfilé med dragonsås, ris",
+              "name": "Stekt kyckling i bitar med sambalchilisås, stekta grönsaker, ris",
               "price": "135 kr"
             },
             {
-              "name": "Veckans pasta: Tortellini med krämig sås, bacon, broccoli, riven ost",
+              "name": "Veckans pasta: Husets lasagne med ostsås",
               "price": "135 kr"
             },
             {
-              "name": "Veckans sallad: Ädelost med päron, bacon, valnötter, honung, balsamico",
+              "name": "Veckans sallad: Ceasarsallad med kyckling, bacon, krutonger, riven ost",
               "price": "135 kr"
             },
             {
-              "name": "Veckans fisk: Stekt panerad spättafile med skagenröra, kokt potatis",
+              "name": "Veckans fisk: Husets fiskgryta med ris (lax, sej, räkor)",
               "price": "135 kr"
             },
             {
@@ -457,7 +530,7 @@
               "price": "160 kr"
             },
             {
-              "name": "Veggie: Quornkyckling med stekta grönsaker, sambalchilisås, ris",
+              "name": "Veggie: Halloumiburgare med chilimajo, sallad, tomat, picklad lök, aioli, pommes frites",
               "price": "140 kr"
             }
           ]
@@ -466,23 +539,23 @@
           "day": "Torsdag",
           "dishes": [
             {
-              "name": "Schnitzel med pommes frites, persiljesmör",
+              "name": "Schnitzel med stekt potatis, persiljesmör",
               "price": "135 kr"
             },
             {
-              "name": "Pyttipanna med stekt ägg, rödbetor",
+              "name": "Kålpudding med gräddsås, lingonsylt, kokt potatis",
               "price": "135 kr"
             },
             {
-              "name": "Veckans pasta: Tortellini med krämig sås, bacon, broccoli, riven ost",
+              "name": "Veckans pasta: Husets lasagne med ostsås",
               "price": "135 kr"
             },
             {
-              "name": "Veckans sallad: Ädelost med päron, bacon, valnötter, honung, balsamico",
+              "name": "Veckans sallad: Ceasarsallad med kyckling, bacon, krutonger, riven ost",
               "price": "135 kr"
             },
             {
-              "name": "Veckans fisk: Stekt panerad spättafile med skagenröra, kokt potatis",
+              "name": "Veckans fisk: Husets fiskgryta med ris (lax, sej, räkor)",
               "price": "135 kr"
             },
             {
@@ -490,7 +563,7 @@
               "price": "160 kr"
             },
             {
-              "name": "Veggie: Quornkyckling med stekta grönsaker, sambalchilisås, ris",
+              "name": "Veggie: Halloumiburgare med chilimajo, sallad, tomat, picklad lök, aioli, pommes frites",
               "price": "140 kr"
             }
           ]
@@ -499,23 +572,23 @@
           "day": "Fredag",
           "dishes": [
             {
-              "name": "Entrecote med bearnaisesås, chilipotatis",
+              "name": "Pepparstek med bearnaisesås, pommes frites",
               "price": "135 kr"
             },
             {
-              "name": "Färsbiff med gräddsås, saltgurka,lingonsylt, potatismos",
+              "name": "Köttfärslimpa med champinjonsås, lingonsylt, potatismos",
               "price": "135 kr"
             },
             {
-              "name": "Veckans pasta: Tortellini med krämig sås, bacon, broccoli, riven ost",
+              "name": "Veckans pasta: Husets lasagne med ostsås",
               "price": "135 kr"
             },
             {
-              "name": "Veckans sallad: Ädelost med päron, bacon, valnötter, honung, balsamico",
+              "name": "Veckans sallad: Ceasarsallad med kyckling, bacon, krutonger, riven ost",
               "price": "135 kr"
             },
             {
-              "name": "Veckans fisk: Stekt panerad spättafile med skagenröra, kokt potatis",
+              "name": "Veckans fisk: Husets fiskgryta med ris (lax, sej, räkor)",
               "price": "135 kr"
             },
             {
@@ -523,7 +596,7 @@
               "price": "160 kr"
             },
             {
-              "name": "Veggie: Quornkyckling med stekta grönsaker, sambalchilisås, ris",
+              "name": "Veggie: Halloumiburgare med chilimajo, sallad, tomat, picklad lök, aioli, pommes frites",
               "price": "140 kr"
             }
           ]
@@ -540,11 +613,7 @@
           "day": "Måndag",
           "dishes": [
             {
-              "name": "Spagetti med Köttfärssås",
-              "price": "135 kr"
-            },
-            {
-              "name": "Stekt lunchkorv serveras med potatismos samt remouladsås",
+              "name": "Grönpeppargryta med fläskfile och grönsaker",
               "price": "135 kr"
             },
             {
@@ -570,7 +639,7 @@
           "day": "Onsdag",
           "dishes": [
             {
-              "name": "Pannbiff med stekt lök samt skysås och stekt potatis",
+              "name": "Biffgryta med paprika, bambuskott och lök serveras med ris",
               "price": "135 kr"
             },
             {
@@ -587,16 +656,8 @@
           "day": "Torsdag",
           "dishes": [
             {
-              "name": "Biff Stroganoff serveras med ris",
-              "price": "135 kr"
-            },
-            {
-              "name": "Ärtsoppa med korv och fläsk samt pannkaka med sylt och grädde",
-              "price": "135 kr"
-            },
-            {
-              "name": "Friterad fiskfile serveras med remouladsås samt kokt potatis",
-              "price": "135 kr"
+              "name": "Hörnets Julbuffe",
+              "price": "199 kr"
             }
           ]
         },
@@ -604,16 +665,8 @@
           "day": "Fredag",
           "dishes": [
             {
-              "name": "Panerad snitsel serveras med rödvinssås, bearnaisesås samt stekt potatis",
-              "price": "135 kr"
-            },
-            {
-              "name": "Hörnets fisk och skaldjursgratäng",
-              "price": "135 kr"
-            },
-            {
-              "name": "Äpplepaj med vaniljvisp",
-              "price": "135 kr"
+              "name": "Hörnets Julbuffe",
+              "price": "199 kr"
             }
           ]
         }
@@ -629,19 +682,19 @@
           "day": "Måndag",
           "dishes": [
             {
-              "name": "Tandoori chicken: Grillad kycklingklubbs med ben marinrad i yoghurt. Tandoori masala, ingefära,vitlölk, gräddsås.",
+              "name": "Tandoori chicken. Grillad kycklingklubbs med ben marinrad i yoghurt. Tandoori masala, ingefära,vitlölk, gräddsås.",
               "price": "98 kr"
             },
             {
-              "name": "Murgh methi malai: Kycklingffile,ingefära,vitlök, grädde.",
+              "name": "Murgh methi malai. Kycklingffile,ingefära,vitlök, grädde.",
               "price": "98 kr"
             },
             {
-              "name": "Malwani gosht: Lammbitar,rostad cocos,tomat,grön chili.",
+              "name": "Malwani gosht. Lammbitar,rostad cocos,tomat,grön chili.",
               "price": "98 kr"
             },
             {
-              "name": "Mix tallrik: Två små vegetariska rätter",
+              "name": "Mix tallrik. Två små vegetariska rätter",
               "price": "98 kr"
             }
           ]
@@ -650,19 +703,19 @@
           "day": "Tisdag",
           "dishes": [
             {
-              "name": "Tandoori chicken: Grillad kycklingklubbs med ben marinrad i yoghurt. Tandoori masala, ingefära,vitlölk, gräddsås.",
+              "name": "Tandoori chicken. Grillad kycklingklubbs med ben marinrad i yoghurt. Tandoori masala, ingefära,vitlölk, gräddsås.",
               "price": "98 kr"
             },
             {
-              "name": "Tikka masala: Kycldingfile med tornat, lök, i en smakfull gräddig kryddsås",
+              "name": "Tikka masala. Kycldingfile med tornat, lök, i en smakfull gräddig kryddsås",
               "price": "98 kr"
             },
             {
-              "name": "Beef kadahi: Oxkött med vitlök, ingefära, grön chili, tomat, paprika i kryddig currysås",
+              "name": "Beef kadahi. Oxkött med vitlök, ingefära, grön chili, tomat, paprika i kryddig currysås",
               "price": "98 kr"
             },
             {
-              "name": "Mix tallrik: Två små vegetariska rätter",
+              "name": "Mix tallrik. Två små vegetariska rätter",
               "price": "98 kr"
             }
           ]
@@ -671,19 +724,19 @@
           "day": "Onsdag",
           "dishes": [
             {
-              "name": "Tandoori chicken: Grillad kycklingklubbs med ben marinrad i yoghurt. Tandoori masala, ingefära,vitlölk, gräddsås.",
+              "name": "Tandoori chicken. Grillad kycklingklubbs med ben marinrad i yoghurt. Tandoori masala, ingefära,vitlölk, gräddsås.",
               "price": "98 kr"
             },
             {
-              "name": "Murgh madras: Kycklingfile med lök, kokosmjölk, ingefära, i smakfull currysås",
+              "name": "Murgh madras. Kycklingfile med lök, kokosmjölk, ingefära, i smakfull currysås",
               "price": "98 kr"
             },
             {
-              "name": "Curry gosht: Lammbitar med lök, tomat, chili i en smakfull curry sås",
+              "name": "Curry gosht. Lammbitar med lök, tomat, chili i en smakfull curry sås",
               "price": "98 kr"
             },
             {
-              "name": "Mix tallrik: Två små vegetariska rätter",
+              "name": "Mix tallrik. Två små vegetariska rätter",
               "price": "98 kr"
             }
           ]
@@ -692,19 +745,19 @@
           "day": "Torsdag",
           "dishes": [
             {
-              "name": "Tandoori chicken: Grillad kycklingklubbs med ben marinrad i yoghurt. Tandoori masala, ingefära,vitlölk, gräddsås.",
+              "name": "Tandoori chicken. Grillad kycklingklubbs med ben marinrad i yoghurt. Tandoori masala, ingefära,vitlölk, gräddsås.",
               "price": "98 kr"
             },
             {
-              "name": "Butter chicken: Kycklingfils i krämig sås. Tomat, grädde.",
+              "name": "Butter chicken. Kycklingfils i krämig sås. Tomat, grädde.",
               "price": "98 kr"
             },
             {
-              "name": "Beef balti: Oxkött med ingefära, champinjoner paprika, i kryddstark sås.",
+              "name": "Beef balti. Oxkött med ingefära, champinjoner paprika, i kryddstark sås.",
               "price": "98 kr"
             },
             {
-              "name": "Mix tallrik: Två små vegetariska rätter",
+              "name": "Mix tallrik. Två små vegetariska rätter",
               "price": "98 kr"
             }
           ]
@@ -713,286 +766,20 @@
           "day": "Fredag",
           "dishes": [
             {
-              "name": "Tandoori chicken: Grillad kycklingklubbs med ben marinrad i yoghurt. Tandoori masala, ingefära,vitlölk, gräddsås.",
+              "name": "Tandoori chicken. Grillad kycklingklubbs med ben marinrad i yoghurt. Tandoori masala, ingefära,vitlölk, gräddsås.",
               "price": "98 kr"
             },
             {
-              "name": "Butter chicken: Kycklingfils i krämig sås. Tomat, grädde.",
+              "name": "Butter chicken. Kycklingfils i krämig sås. Tomat, grädde.",
               "price": "98 kr"
             },
             {
-              "name": "Beef balti: Oxkött med ingefära, champinjoner paprika, i kryddstark sås.",
+              "name": "Beef balti. Oxkött med ingefära, champinjoner paprika, i kryddstark sås.",
               "price": "98 kr"
             },
             {
-              "name": "Mix tallrik: Två små vegetariska rätter",
+              "name": "Mix tallrik. Två små vegetariska rätter",
               "price": "98 kr"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Kalimera",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://kalimeramezetapas.se/veckans-lunch/",
-      "days": [
-        {
-          "day": "Måndag",
-          "dishes": [
-            {
-              "name": "Biff Stroganoff, serveras med basmatiris & gräddfil",
-              "price": "139 kr"
-            },
-            {
-              "name": "Långbakad Högrev, serveras med rödvinsås, chili- fetaostkräm & rostad potatis.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Kalimeras Kebab ( kyckling ) tomat , lök, paprika, serveras på bädd av pommes frites & tzatziki",
-              "price": "149 kr"
-            },
-            {
-              "name": "Vin pocherad Torskfilé, brynt smör, kapris, rödbetor, pepparrot & kokt potatis",
-              "price": "159 kr"
-            },
-            {
-              "name": "200Gr Högrevsburgare med cheddar, tryffelmajo, picklad rödlök, pommes frites, lökringar & cheddardipp.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Pasta med oxfilé , lök, paprika & grönpepparsås",
-              "price": "139 kr"
-            },
-            {
-              "name": "Moussaka, serveras med tzatziki.",
-              "price": "139 kr"
-            }
-          ]
-        },
-        {
-          "day": "Tisdag",
-          "dishes": [
-            {
-              "name": "Biff Stroganoff, serveras med basmatiris & gräddfil",
-              "price": "139 kr"
-            },
-            {
-              "name": "Långbakad Högrev, serveras med rödvinsås, chili- fetaostkräm & rostad potatis.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Kalimeras Kebab ( kyckling ) tomat , lök, paprika, serveras på bädd av pommes frites & tzatziki",
-              "price": "149 kr"
-            },
-            {
-              "name": "Vin pocherad Torskfilé, brynt smör, kapris, rödbetor, pepparrot & kokt potatis",
-              "price": "159 kr"
-            },
-            {
-              "name": "200Gr Högrevsburgare med cheddar, tryffelmajo, picklad rödlök, pommes frites, lökringar & cheddardipp.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Pasta med oxfilé , lök, paprika & grönpepparsås",
-              "price": "139 kr"
-            },
-            {
-              "name": "Moussaka, serveras med tzatziki.",
-              "price": "139 kr"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Biff Stroganoff, serveras med basmatiris & gräddfil",
-              "price": "139 kr"
-            },
-            {
-              "name": "Långbakad Högrev, serveras med rödvinsås, chili- fetaostkräm & rostad potatis.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Kalimeras Kebab ( kyckling ) tomat , lök, paprika, serveras på bädd av pommes frites & tzatziki",
-              "price": "149 kr"
-            },
-            {
-              "name": "Vin pocherad Torskfilé, brynt smör, kapris, rödbetor, pepparrot & kokt potatis",
-              "price": "159 kr"
-            },
-            {
-              "name": "200Gr Högrevsburgare med cheddar, tryffelmajo, picklad rödlök, pommes frites, lökringar & cheddardipp.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Pasta med oxfilé , lök, paprika & grönpepparsås",
-              "price": "139 kr"
-            },
-            {
-              "name": "Moussaka, serveras med tzatziki.",
-              "price": "139 kr"
-            }
-          ]
-        },
-        {
-          "day": "Torsdag",
-          "dishes": [
-            {
-              "name": "Biff Stroganoff, serveras med basmatiris & gräddfil",
-              "price": "139 kr"
-            },
-            {
-              "name": "Långbakad Högrev, serveras med rödvinsås, chili- fetaostkräm & rostad potatis.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Kalimeras Kebab ( kyckling ) tomat , lök, paprika, serveras på bädd av pommes frites & tzatziki",
-              "price": "149 kr"
-            },
-            {
-              "name": "Vin pocherad Torskfilé, brynt smör, kapris, rödbetor, pepparrot & kokt potatis",
-              "price": "159 kr"
-            },
-            {
-              "name": "200Gr Högrevsburgare med cheddar, tryffelmajo, picklad rödlök, pommes frites, lökringar & cheddardipp.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Pasta med oxfilé , lök, paprika & grönpepparsås",
-              "price": "139 kr"
-            },
-            {
-              "name": "Moussaka, serveras med tzatziki.",
-              "price": "139 kr"
-            }
-          ]
-        },
-        {
-          "day": "Fredag",
-          "dishes": [
-            {
-              "name": "Biff Stroganoff, serveras med basmatiris & gräddfil",
-              "price": "139 kr"
-            },
-            {
-              "name": "Långbakad Högrev, serveras med rödvinsås, chili- fetaostkräm & rostad potatis.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Kalimeras Kebab ( kyckling ) tomat , lök, paprika, serveras på bädd av pommes frites & tzatziki",
-              "price": "149 kr"
-            },
-            {
-              "name": "Vin pocherad Torskfilé, brynt smör, kapris, rödbetor, pepparrot & kokt potatis",
-              "price": "159 kr"
-            },
-            {
-              "name": "200Gr Högrevsburgare med cheddar, tryffelmajo, picklad rödlök, pommes frites, lökringar & cheddardipp.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Pasta med oxfilé , lök, paprika & grönpepparsås",
-              "price": "139 kr"
-            },
-            {
-              "name": "Moussaka, serveras med tzatziki.",
-              "price": "139 kr"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Bryggan",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
-      "days": [
-        {
-          "day": "Måndag",
-          "dishes": [
-            {
-              "name": "Kött: Fläsklägg, rotmos, senapssås, färskriven pepparrot, krispiglök",
-              "price": "139 kr"
-            },
-            {
-              "name": "Fisk: Friterad spätta, rotmos, salviasky, curry-/fänkål, dill",
-              "price": "139 kr"
-            },
-            {
-              "name": "Bryggans Caesarsallad - Romansallad, bacon, parmesan, caesardressing, tomat, syrad lök, krispig panko. Välj: Kyckling, räkor eller halloumi (endast caesar 110:-)",
-              "price": "139 kr"
-            }
-          ]
-        },
-        {
-          "day": "Tisdag",
-          "dishes": [
-            {
-              "name": "Kött: Stekt rimmat fläsk med raggmunk, rårörda lingon, alt, löksås, kokt potatis",
-              "price": "139 kr"
-            },
-            {
-              "name": "Fisk: Fisk-/skaldjurslasagne, vitvinsås, parmesan, dillolja",
-              "price": "139 kr"
-            },
-            {
-              "name": "Bryggans Caesarsallad - Romansallad, bacon, parmesan, caesardressing, tomat, syrad lök, krispig panko. Välj: Kyckling, räkor eller halloumi (endast caesar 110:-)",
-              "price": "139 kr"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Kött: Helstekt fläskkarre, potatisgratäng, kantarellsås, äpplemos, bönor",
-              "price": "139 kr"
-            },
-            {
-              "name": "Fisk: Stekt lax, dillkokt potatis, citronsås, räkor, gröna ärter",
-              "price": "139 kr"
-            },
-            {
-              "name": "Bryggans Caesarsallad - Romansallad, bacon, parmesan, caesardressing, tomat, syrad lök, krispig panko. Välj: Kyckling, räkor eller halloumi (endast caesar 110:-)",
-              "price": "139 kr"
-            }
-          ]
-        },
-        {
-          "day": "Torsdag",
-          "dishes": [
-            {
-              "name": "Kött: Kycklingschnitzel fylld med taleggio och rökt skinka, potatispuré, pepparsås, persilja",
-              "price": "139 kr"
-            },
-            {
-              "name": "Fisk: Stekt strömming, potatispuré, brynt smör, rårörda lingon",
-              "price": "139 kr"
-            },
-            {
-              "name": "Bryggans Caesarsallad - Romansallad, bacon, parmesan, caesardressing, tomat, syrad lök, krispig panko. Välj: Kyckling, räkor eller halloumi (endast caesar 110:-)",
-              "price": "139 kr"
-            }
-          ]
-        },
-        {
-          "day": "Fredag",
-          "dishes": [
-            {
-              "name": "Kött: Confiterat anklår, hasselbackspotatis, apelsinsky, baconlindade haricots verts",
-              "price": "139 kr"
-            },
-            {
-              "name": "Fisk: Varmrökt lax, hummerhollandaise, kokt potatis, gräslök, fänkål",
-              "price": "139 kr"
-            },
-            {
-              "name": "Bryggans Caesarsallad - Romansallad, bacon, parmesan, caesardressing, tomat, syrad lök, krispig panko. Välj: Kyckling, räkor eller halloumi (endast caesar 110:-)",
-              "price": "139 kr"
             }
           ]
         }
@@ -1004,8 +791,181 @@
       "region": "torslanda",
       "url": "https://www.facebook.com/sockermajas/",
       "days": [],
-      "error": "Ingen LUNCHMENY V.47 publicerad än (2 senaste bildinlägg kontrollerade)",
+      "error": "Ingen LUNCHMENY V.48 publicerad än (2 senaste bildinlägg kontrollerade)",
       "not_published": true
+    },
+    {
+      "name": "Kalimera",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://kalimeramezetapas.se/veckans-lunch/",
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Långbakad Fläskkarré, haricot verts, grönpepparsås & friterad krisp potatis.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Efes Pilic, grillad kycklingfilé, cheddarsås, haricot verts & rostad potatis.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Klassisk Wallenbergare, gräddsås, rårörda lingon, gröna ärtor & potatispuré",
+              "price": "149 kr"
+            },
+            {
+              "name": "Fiskgratäng, torskfilé, hummersås, pommes duchesse & handskalade räkor.",
+              "price": "159 kr"
+            },
+            {
+              "name": "200Gr Högrevsburgare med cheddar, tryffelmajo, picklad rödlök, pommes frites, lökringar & cheddardipp.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Pasta Amore , fläskfilé, bacon, lök, vitlök & grädde.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Moussaka, serveras med tzatziki.",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Långbakad Fläskkarré, haricot verts, grönpepparsås & friterad krisp potatis.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Efes Pilic, grillad kycklingfilé, cheddarsås, haricot verts & rostad potatis.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Klassisk Wallenbergare, gräddsås, rårörda lingon, gröna ärtor & potatispuré",
+              "price": "149 kr"
+            },
+            {
+              "name": "Fiskgratäng, torskfilé, hummersås, pommes duchesse & handskalade räkor.",
+              "price": "159 kr"
+            },
+            {
+              "name": "200Gr Högrevsburgare med cheddar, tryffelmajo, picklad rödlök, pommes frites, lökringar & cheddardipp.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Pasta Amore , fläskfilé, bacon, lök, vitlök & grädde.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Moussaka, serveras med tzatziki.",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Långbakad Fläskkarré, haricot verts, grönpepparsås & friterad krisp potatis.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Efes Pilic, grillad kycklingfilé, cheddarsås, haricot verts & rostad potatis.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Klassisk Wallenbergare, gräddsås, rårörda lingon, gröna ärtor & potatispuré",
+              "price": "149 kr"
+            },
+            {
+              "name": "Fiskgratäng, torskfilé, hummersås, pommes duchesse & handskalade räkor.",
+              "price": "159 kr"
+            },
+            {
+              "name": "200Gr Högrevsburgare med cheddar, tryffelmajo, picklad rödlök, pommes frites, lökringar & cheddardipp.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Pasta Amore , fläskfilé, bacon, lök, vitlök & grädde.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Moussaka, serveras med tzatziki.",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Torsdag",
+          "dishes": [
+            {
+              "name": "Långbakad Fläskkarré, haricot verts, grönpepparsås & friterad krisp potatis.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Efes Pilic, grillad kycklingfilé, cheddarsås, haricot verts & rostad potatis.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Klassisk Wallenbergare, gräddsås, rårörda lingon, gröna ärtor & potatispuré",
+              "price": "149 kr"
+            },
+            {
+              "name": "Fiskgratäng, torskfilé, hummersås, pommes duchesse & handskalade räkor.",
+              "price": "159 kr"
+            },
+            {
+              "name": "200Gr Högrevsburgare med cheddar, tryffelmajo, picklad rödlök, pommes frites, lökringar & cheddardipp.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Pasta Amore , fläskfilé, bacon, lök, vitlök & grädde.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Moussaka, serveras med tzatziki.",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Fredag",
+          "dishes": [
+            {
+              "name": "Långbakad Fläskkarré, haricot verts, grönpepparsås & friterad krisp potatis.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Efes Pilic, grillad kycklingfilé, cheddarsås, haricot verts & rostad potatis.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Klassisk Wallenbergare, gräddsås, rårörda lingon, gröna ärtor & potatispuré",
+              "price": "149 kr"
+            },
+            {
+              "name": "Fiskgratäng, torskfilé, hummersås, pommes duchesse & handskalade räkor.",
+              "price": "159 kr"
+            },
+            {
+              "name": "200Gr Högrevsburgare med cheddar, tryffelmajo, picklad rödlök, pommes frites, lökringar & cheddardipp.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Pasta Amore , fläskfilé, bacon, lök, vitlök & grädde.",
+              "price": "139 kr"
+            },
+            {
+              "name": "Moussaka, serveras med tzatziki.",
+              "price": "139 kr"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
