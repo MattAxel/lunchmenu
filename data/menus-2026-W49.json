@@ -1,6 +1,6 @@
 {
   "week": "2026-W49",
-  "generated": "2026-11-30T09:51:56",
+  "generated": "2026-11-30T10:28:39",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -1749,9 +1749,64 @@
       "area": "Platinan",
       "region": "platinan",
       "url": "https://ahlstromskonditori.se/",
-      "days": [],
-      "manual": true,
-      "not_published": true
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Krämig jordärtskocksoppa som toppas med solrosfrön och bacon"
+            },
+            {
+              "name": "Veckans varma: Chevré chaud / grillad levain med chevréost med rödbeta , serveras med sidosallad"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Krämig jordärtskocksoppa som toppas med solrosfrön och bacon"
+            },
+            {
+              "name": "Veckans varma: Chevré chaud / grillad levain med chevréost med rödbeta , serveras med sidosallad"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Krämig jordärtskocksoppa som toppas med solrosfrön och bacon"
+            },
+            {
+              "name": "Veckans varma: Chevré chaud / grillad levain med chevréost med rödbeta , serveras med sidosallad"
+            }
+          ]
+        },
+        {
+          "day": "Torsdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Krämig jordärtskocksoppa som toppas med solrosfrön och bacon"
+            },
+            {
+              "name": "Veckans varma: Chevré chaud / grillad levain med chevréost med rödbeta , serveras med sidosallad"
+            }
+          ]
+        },
+        {
+          "day": "Fredag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Krämig jordärtskocksoppa som toppas med solrosfrön och bacon"
+            },
+            {
+              "name": "Veckans varma: Chevré chaud / grillad levain med chevréost med rödbeta , serveras med sidosallad"
+            }
+          ]
+        }
+      ],
+      "manual": true
     }
   ]
 }
