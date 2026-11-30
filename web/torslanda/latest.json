@@ -1,6 +1,6 @@
 {
   "week": "2026-W49",
-  "generated": "2026-11-30T10:52:06",
+  "generated": "2026-11-30T11:56:28",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -890,8 +890,73 @@
       "area": "Amhult",
       "region": "torslanda",
       "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
-      "days": [],
-      "error": "Menu image is for week 48 (alt='meny v.48', file='A4 - meny v.48.jpg'), expected week 49"
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Kött: Wallenbergare på kalvfärs, potatispuré, brynt smör, gröna ärter, rårörda lingon",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Gravlax, dill-/blomkålsstuvad potatis, senapscreme, syrad lök",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Kött: Stekt rimmat fläsk med raggmunk, rårörda lingon, alt, löksås, kokt potatis",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Mandelbakad kolja, brynt smör, dillslungad potatis, gröna ärter",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Kött: Oxbringa, rostade rotfrukter, senap, rostad lök",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Stekt lax, rostade rotfrukter, getostcreme, krispig parmaskinka",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Torsdag",
+          "dishes": [
+            {
+              "name": "Kött: Kyckling i currysås, jasminris, mangochutney, rostade nötter, bananchips",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Smörstekt sejrygg, rostad persiljerot, chilirostad savoykål, sandefjordsås",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Fredag",
+          "dishes": [
+            {
+              "name": "Kött: Entrecote(200g),rödvinssås, pommes med tryffelpecorino, dragonsmör",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Varmröktlax, dillkoktpotatis, apelsin-/hollandaise, miso rostad morot",
+              "price": "139 kr"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Sockermajas",
@@ -899,8 +964,7 @@
       "region": "torslanda",
       "url": "https://www.facebook.com/sockermajas/",
       "days": [],
-      "error": "Ingen LUNCHMENY V.49 publicerad än (2 senaste bildinlägg kontrollerade)",
-      "not_published": true
+      "error": "Could not read any post images from https://www.facebook.com/sockermajas/"
     }
   ]
 }
