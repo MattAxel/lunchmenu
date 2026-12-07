@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generated": "2026-12-07T08:26:17",
+  "generated": "2026-12-07T09:52:31",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -1658,9 +1658,64 @@
       "area": "Platinan",
       "region": "platinan",
       "url": "https://ahlstromskonditori.se/",
-      "days": [],
-      "manual": true,
-      "not_published": true
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Ann-Sofies krämig kräftsoppa med surdegskrutonger"
+            },
+            {
+              "name": "Veckans varma: Kantarellpaj med bacon & västerbottenost serveras med rårörda lingon och syrad grädde"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Ann-Sofies krämig kräftsoppa med surdegskrutonger"
+            },
+            {
+              "name": "Veckans varma: Kantarellpaj med bacon & västerbottenost serveras med rårörda lingon och syrad grädde"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Ann-Sofies krämig kräftsoppa med surdegskrutonger"
+            },
+            {
+              "name": "Veckans varma: Kantarellpaj med bacon & västerbottenost serveras med rårörda lingon och syrad grädde"
+            }
+          ]
+        },
+        {
+          "day": "Torsdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Ann-Sofies krämig kräftsoppa med surdegskrutonger"
+            },
+            {
+              "name": "Veckans varma: Kantarellpaj med bacon & västerbottenost serveras med rårörda lingon och syrad grädde"
+            }
+          ]
+        },
+        {
+          "day": "Fredag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: Ann-Sofies krämig kräftsoppa med surdegskrutonger"
+            },
+            {
+              "name": "Veckans varma: Kantarellpaj med bacon & västerbottenost serveras med rårörda lingon och syrad grädde"
+            }
+          ]
+        }
+      ],
+      "manual": true
     }
   ]
 }
