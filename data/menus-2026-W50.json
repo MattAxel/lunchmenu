@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generated": "2026-12-07T11:20:48",
+  "generated": "2026-12-07T18:30:22",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -1705,8 +1705,73 @@
       "area": "Amhult",
       "region": "torslanda",
       "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
-      "days": [],
-      "error": "Menu image is for week 49 (alt='meny v.49', file='A4 - meny v.49.jpg'), expected week 50"
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Kött: Pannbiff, stekt potatis, löksky, saltgurka, persilja",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Ångad Sejrygg, kokt potatis, sandefjordsås, löjrom, gräslök, gröna ärter",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Kött: Stekt rimmat fläsk med raggmunk, rårörda lingon, alt, löksås, kokt potatis",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Pocherad dagensfångst, kokt potatis, ägg-/persiljesås, färskriven pepparrot",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Kött: Strimlad entrecote, oystersås, purjolök, jasminris, rostade sesamfrön, vårlök",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Laxfärserad rödtunga, hummersås, dillkoktpotatis, räkor, fänkål, haricovertes",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Torsdag",
+          "dishes": [
+            {
+              "name": "Kött: Lammgryta med timjan, rosmarin, tomat, potatispuré, yhogurt, chimichurri",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Stekt strömming, potatispuré, brynt smör, rårörda lingon",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Fredag",
+          "dishes": [
+            {
+              "name": "Kött: Kalvschnitzel, råstektpotatis, rödvinssås, kapris-/anjovissmör, gröna ärter",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Teriyaki lax, jasminris, smashad chiligurka, ingefärsmayo, koriander",
+              "price": "139 kr"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Sockermajas",
