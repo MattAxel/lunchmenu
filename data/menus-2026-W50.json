@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generated": "2026-12-07T09:52:31",
+  "generated": "2026-12-07T10:34:25",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -110,14 +110,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "Bryggan",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
-      "days": [],
-      "error": "Menu image is for week 49 (alt='meny v.49', file='A4 - meny v.49.jpg'), expected week 50"
     },
     {
       "name": "Masala Corner",
@@ -665,15 +657,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "Sockermajas",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.facebook.com/sockermajas/",
-      "days": [],
-      "error": "Ingen LUNCHMENY V.50 publicerad än (2 senaste bildinlägg kontrollerade)",
-      "not_published": true
     },
     {
       "name": "Kalimera",
@@ -1716,6 +1699,23 @@
         }
       ],
       "manual": true
+    },
+    {
+      "name": "Bryggan",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
+      "days": [],
+      "error": "Menu image is for week 49 (alt='meny v.49', file='A4 - meny v.49.jpg'), expected week 50"
+    },
+    {
+      "name": "Sockermajas",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.facebook.com/sockermajas/",
+      "days": [],
+      "error": "Ingen LUNCHMENY V.50 publicerad än (1 senaste bildinlägg kontrollerade)",
+      "not_published": true
     }
   ]
 }
