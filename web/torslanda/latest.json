@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generated": "2026-12-07T10:34:25",
+  "generated": "2026-12-07T11:20:48",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -845,7 +845,7 @@
       "region": "torslanda",
       "url": "https://www.facebook.com/sockermajas/",
       "days": [],
-      "error": "Ingen LUNCHMENY V.50 publicerad än (1 senaste bildinlägg kontrollerade)",
+      "error": "Ingen LUNCHMENY V.50 publicerad än (2 senaste bildinlägg kontrollerade)",
       "not_published": true
     }
   ]
