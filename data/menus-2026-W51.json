@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generated": "2026-12-14T10:34:19",
+  "generated": "2026-12-15T00:18:04",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -1713,23 +1713,6 @@
       ]
     },
     {
-      "name": "Bryggan",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
-      "days": [],
-      "error": "Menu image is for week 50 (alt='meny v.50', file='A4 - Meny v.50-26.jpg'), expected week 51"
-    },
-    {
-      "name": "Sockermajas",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.facebook.com/sockermajas/",
-      "days": [],
-      "error": "Ingen LUNCHMENY V.51 publicerad än (2 senaste bildinlägg kontrollerade)",
-      "not_published": true
-    },
-    {
       "name": "Ahlströms Konditori",
       "area": "Platinan",
       "region": "platinan",
@@ -1792,6 +1775,87 @@
         }
       ],
       "manual": true
+    },
+    {
+      "name": "Bryggan",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
+      "days": [],
+      "error": "Menu image is for week 50 (alt='meny v.50', file='A4 - Meny v.50-26.jpg'), expected week 51"
+    },
+    {
+      "name": "Sockermajas",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.facebook.com/sockermajas/",
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Gulaschsoppa på buffé eller tomatsoppa",
+              "price": "149 kr"
+            },
+            {
+              "name": "Sallad med svartris, rotfrukter, kyckling eller handskalade räkor",
+              "price": "149 kr"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Gulaschsoppa på buffé eller tomatsoppa",
+              "price": "149 kr"
+            },
+            {
+              "name": "Sallad med honungsrostade rödbetor, kyckling eller handskalade räkor",
+              "price": "149 kr"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Köttbullar med mos, gräddsås och rårörda lingon",
+              "price": "149 kr"
+            },
+            {
+              "name": "Sallad med varmrökt lax och handskalade räkor",
+              "price": "149 kr"
+            }
+          ]
+        },
+        {
+          "day": "Torsdag",
+          "dishes": [
+            {
+              "name": "Kycklinglasagne på buffé",
+              "price": "149 kr"
+            },
+            {
+              "name": "Sallad med basmatiris, melon, kyckling eller handskalade räkor",
+              "price": "149 kr"
+            }
+          ]
+        },
+        {
+          "day": "Fredag",
+          "dishes": [
+            {
+              "name": "Fisksoppa på buffé med vitlöksbröd",
+              "price": "149 kr"
+            },
+            {
+              "name": "Sallad med risnudlar, jordnötter, kyckling eller handskalade räkor",
+              "price": "149 kr"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
