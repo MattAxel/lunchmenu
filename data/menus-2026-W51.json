@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generated": "2026-12-14T10:32:25",
+  "generated": "2026-12-14T10:34:19",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -1734,9 +1734,64 @@
       "area": "Platinan",
       "region": "platinan",
       "url": "https://ahlstromskonditori.se/",
-      "days": [],
-      "manual": true,
-      "not_published": true
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: En härlig soppa på potatis och broccoli med ädelost och valnötter vid sidan om"
+            },
+            {
+              "name": "Veckans varma: Grillad Levain med portabellosvamp och gruyère ost serveras med sidosallad och tryffelcreme"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: En härlig soppa på potatis och broccoli med ädelost och valnötter vid sidan om"
+            },
+            {
+              "name": "Veckans varma: Grillad Levain med portabellosvamp och gruyère ost serveras med sidosallad och tryffelcreme"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: En härlig soppa på potatis och broccoli med ädelost och valnötter vid sidan om"
+            },
+            {
+              "name": "Veckans varma: Grillad Levain med portabellosvamp och gruyère ost serveras med sidosallad och tryffelcreme"
+            }
+          ]
+        },
+        {
+          "day": "Torsdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: En härlig soppa på potatis och broccoli med ädelost och valnötter vid sidan om"
+            },
+            {
+              "name": "Veckans varma: Grillad Levain med portabellosvamp och gruyère ost serveras med sidosallad och tryffelcreme"
+            }
+          ]
+        },
+        {
+          "day": "Fredag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: En härlig soppa på potatis och broccoli med ädelost och valnötter vid sidan om"
+            },
+            {
+              "name": "Veckans varma: Grillad Levain med portabellosvamp och gruyère ost serveras med sidosallad och tryffelcreme"
+            }
+          ]
+        }
+      ],
+      "manual": true
     }
   ]
 }
