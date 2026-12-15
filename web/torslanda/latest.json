@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generated": "2026-12-15T00:18:04",
+  "generated": "2026-12-15T05:57:10",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -886,14 +886,6 @@
       ]
     },
     {
-      "name": "Bryggan",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
-      "days": [],
-      "error": "Menu image is for week 50 (alt='meny v.50', file='A4 - Meny v.50-26.jpg'), expected week 51"
-    },
-    {
       "name": "Sockermajas",
       "area": "Amhult",
       "region": "torslanda",
@@ -965,6 +957,14 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Bryggan",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
+      "days": [],
+      "error": "Menu image is for week 50 (alt='meny v.50', file='A4 - Meny v.50-26.jpg'), expected week 51"
     }
   ]
 }
