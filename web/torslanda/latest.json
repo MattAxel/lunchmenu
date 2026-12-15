@@ -963,8 +963,93 @@
       "area": "Amhult",
       "region": "torslanda",
       "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
-      "days": [],
-      "error": "Menu image is for week 50 (alt='meny v.50', file='A4 - Meny v.50-26.jpg'), expected week 51"
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Kött: Timjanstekt fläskkarre, råstekt potatis, kantarellsås, pressgurka, gelé",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Teriyaki lax, sesamris, soymayo, gari, sojabönor, syradgurka",
+              "price": "139 kr"
+            },
+            {
+              "name": "Bryggans Caesarsallad - Romansallad, bacon, parmesan, caesardressing, tomat, syrad lök, krispig panko. Välj: Kyckling, räkor eller halloumi (inkl. salladsbuffé, vatten, kaffe & något sött 139:- endast caesar 110:-)",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Kött: Stekt rimmat fläsk med raggmunk, rårörda lingon, alt. löksås, kokt potatis",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Ångad sej, skagenröra, citron-/dillstompad potatis, bryntsmör",
+              "price": "139 kr"
+            },
+            {
+              "name": "Bryggans Caesarsallad - Romansallad, bacon, parmesan, caesardressing, tomat, syrad lök, krispig panko. Välj: Kyckling, räkor eller halloumi (inkl. salladsbuffé, vatten, kaffe & något sött 139:- endast caesar 110:-)",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Kött: Skomakarlåda, potatispuré, ryggbiff, rödvinssky, purjolök, bacon",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Gravad lax, dill-/hummerstuvad potatis, färskriven pepparrot, picklade sesamfrön",
+              "price": "139 kr"
+            },
+            {
+              "name": "Bryggans Caesarsallad - Romansallad, bacon, parmesan, caesardressing, tomat, syrad lök, krispig panko. Välj: Kyckling, räkor eller halloumi (inkl. salladsbuffé, vatten, kaffe & något sött 139:- endast caesar 110:-)",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Torsdag",
+          "dishes": [
+            {
+              "name": "Kött: Nötfärsbiff, potatispuré, rödvinsky, rödbetor, kaprissmör, saltgurka",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Friterad spätta, potatispuré, tartarsås, gröna ärter, citron",
+              "price": "139 kr"
+            },
+            {
+              "name": "Bryggans Caesarsallad - Romansallad, bacon, parmesan, caesardressing, tomat, syrad lök, krispig panko. Välj: Kyckling, räkor eller halloumi (inkl. salladsbuffé, vatten, kaffe & något sött 139:- endast caesar 110:-)",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Fredag",
+          "dishes": [
+            {
+              "name": "Kött: Rödvinsbräserat högrev, rotfruktsgratäng, rosmarinsky, crispychili/honeysmör",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Varmrökt lax, dillkokt potatis, löjromscreme, räkor, fänkål",
+              "price": "139 kr"
+            },
+            {
+              "name": "Bryggans Caesarsallad - Romansallad, bacon, parmesan, caesardressing, tomat, syrad lök, krispig panko. Välj: Kyckling, räkor eller halloumi (inkl. salladsbuffé, vatten, kaffe & något sött 139:- endast caesar 110:-)",
+              "price": "139 kr"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
