@@ -1,6 +1,6 @@
 {
-  "week": "2026-W51",
-  "generated": "2026-12-15T05:57:10",
+  "week": "2026-W52",
+  "generated": "2026-12-21T08:22:22",
   "restaurants": [
     {
       "name": "Björkmans Skafferi",
@@ -12,19 +12,19 @@
           "day": "Måndag",
           "dishes": [
             {
-              "name": "Grönt: Rostad blomkål & brysselkål, serverad med krossad potatis, brynt chilismör, toppat med rucola, parmesan & rostade pumpafrön",
+              "name": "Grönt: Mexican cheese, rostad stekost kryddad med mexikansk kryddmix, rostad potatis & majs, ört & chilimajo, koriander & chilirostad majs",
               "price": "135 kr"
             },
             {
-              "name": "Fågel: Chicken cashew, strimlad kyckling i ostronsås med bambuskott, paprika & jasminris, toppat med rostade cashewnötter",
+              "name": "Fågel: Dan dan nudlar, sojastekt kycklingfärs med äggnudlar i jordnötssås, toppat med spetskål & krispig chiliolja",
               "price": "135 kr"
             },
             {
-              "name": "Fisk: Olivbakad fesk, med blonda rotfrukter & potatis samt skaldjurssås med dragon & tomat",
+              "name": "Fisk: Friterad fesk med skagenröra, potatis rostad i örtsmör samt sallad på gröna blad",
               "price": "135 kr"
             },
             {
-              "name": "Kött: Köttbullar i gräddsås, med krossad potatis, pressgurka. persilja & rårörda lingon",
+              "name": "Kött: Köttbullar i gräddsås med potatismos, pressgurka & rårörda lingon",
               "price": "135 kr"
             }
           ]
@@ -33,82 +33,15 @@
           "day": "Tisdag",
           "dishes": [
             {
-              "name": "Grönt: Roasted broccoli, med hoisinsås, jasminris, rökt tofu, salladslök & salt frögranola",
+              "name": "Grönt: Falafel gjord på mungbönor med hummus, bakade betor & smulad vitost, babyspenat & salt frögranola",
               "price": "135 kr"
             },
             {
-              "name": "Fågel: Chicken laab, stekt kycklingfärs i thailänska kryddor med jasminris, grillad lime, mynta, koriander & krossat rostat ris",
+              "name": "Fågel: Korean fried chicken, friterad kyckling med gochujangsås, ris, picklad rättika & rostade sesamfrön",
               "price": "135 kr"
             },
             {
-              "name": "Fisk: Stekt fesk & potatis krossad med kapris, citron & persilja, basilikasås samt rostade solrosfrön & örter",
-              "price": "135 kr"
-            },
-            {
-              "name": "Kött: Raggmunk med fläsk, serverat med rårörda lingon & rosésallad",
-              "price": "135 kr"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Grönt: Mushroom gnocchi with burrata, potatispasta med svamp & tomatragu toppat med burrata, ruccola & riven parmesan",
-              "price": "135 kr"
-            },
-            {
-              "name": "Fågel: Tandoori chicken, grillad marinerad kyckling med basmatiris, gurkraita, morot i mangochutneydressing samt krossade papadums",
-              "price": "135 kr"
-            },
-            {
-              "name": "Fisk: Friterad spätta med tatarsås, serverad med potatis samt sallad på broccoli, dill & citron",
-              "price": "135 kr"
-            },
-            {
-              "name": "Kött: Bulgogi, på högrev med picklade böngroddar, jasminris & sallad på gurka salladslök & rostade sesamfrön",
-              "price": "135 kr"
-            }
-          ]
-        },
-        {
-          "day": "Torsdag",
-          "dishes": [
-            {
-              "name": "Grönt: Aloo gobi, potatis & blomkålscurry med basmatiris, vitlöksnaan, myntayoghurt & koriander",
-              "price": "135 kr"
-            },
-            {
-              "name": "Fågel: Orange chicken, friterad kyckling i sötsur apelsinsås, jasminris, koriander & rostad schalottenlök",
-              "price": "135 kr"
-            },
-            {
-              "name": "Fisk: Tom yam, thailändsk fisk & räksoppa med risnudlar, tomat & champinjon, toppat med koriander",
-              "price": "135 kr"
-            },
-            {
-              "name": "Kött: Kalvfärsbiff med pepparsås, serveras med hasselbackspotatis samt sallad på grönkål & kapris",
-              "price": "135 kr"
-            }
-          ]
-        },
-        {
-          "day": "Fredag",
-          "dishes": [
-            {
-              "name": "Grönt: Veggie samosas, indiska piroger med salt yoghurt, basmatiris, morot & koriandersallad samt chilirostad kokos",
-              "price": "135 kr"
-            },
-            {
-              "name": "Fågel: Chicken chashu don, grillad, marinerad kyckling med sojamarinerade ägg, wasabiteriyakisås wakameris & salladslök",
-              "price": "135 kr"
-            },
-            {
-              "name": "Fisk: Crispy shrimp dumplings, friterade räkdumplings med jasminris, sallad på morot, vitkål & mynta samt nouc cham dressing & rostade jordnötter",
-              "price": "135 kr"
-            },
-            {
-              "name": "Kött: Grillad kalvhögrev, med pommes, bearnaise sås & vitlöksstekta champinjoner",
+              "name": "Kött: Kött & pommes, långbakad kalvhögrev med pommes i chilisalt, chimichurri, jalapeno majo & baconfrästa haricots verts",
               "price": "135 kr"
             }
           ]
@@ -125,39 +58,31 @@
           "day": "Måndag",
           "dishes": [
             {
-              "name": "Around the world: Kolgrillad kyckling i libabröd med picklad lök, tzatziki, krispsallad, tomat samt persilja & pepperoni",
+              "name": "Green Kitchen: Koreansk Bowl – Chilikryddad kycklingfilé, picklad savoykål, kokt ägg, ris, plocksallad, limedressad morot toppas med kimchidressing, koriander och sesamfrön",
               "price": null
             },
             {
-              "name": "Green Kitchen: Vietnamesisk Bowl – Chilimarinerad kyckling serveras med ingefärsmarinerad rödkål, sesamsmaksatt quinoa, picklad morot, srirachadressing samt sojabönor toppas med koriander & sesamfrön",
+              "name": "Green Kitchen: Koreansk Veg Bowl – Chilistekt halloumi, picklad savoykål, kokt ägg, ris, plocksallad, limedressad morot toppas med kimchidressing, koriander och sesamfrön",
               "price": null
             },
             {
-              "name": "Green Kitchen: Vietnamesisk Vegetarisk Bowl – Chilimarinerad halloumi serveras med ingefärsmarinerad rödkål, sesamsmaksatt quinoa, picklad morot, srirachadressing samt sojabönor toppas med koriander & sesamfrön",
+              "name": "Green Kitchen: Cesarsallad – Kyckling, bacon, grana padano, sallad, gurka, tomat, lök, brödkrutonger samt cesardressing",
               "price": null
             },
             {
-              "name": "Cesarsallad – Kyckling, bacon, grana padano, sallad, gurka, tomat, lök, brödkrutonger samt cesardressing",
+              "name": "Fish Market: Havets wallenbergare serveras med skagencrème samt potatispuré toppas med dillsallad och citron",
               "price": null
             },
             {
-              "name": "Fish Market: Bohusländsk Fisksoppa krämig fisksoppa med juliennegrönsaker serveras med aioli samt vitlöksbröd",
+              "name": "Butcher´s: Kolgrillad fläskytterfilé serveras med rödvinsky samt friterad klyftpotatis toppas med café de pariscrème & örtsallad",
               "price": null
             },
             {
-              "name": "Butcher´s: Kalvfärsbiff serveras med krämig grönpepparsås samt purjolökstekt stråpotatis samt svartvinbärsgelé toppas med örtsallad",
+              "name": "East Asia: Korean fried Chicken serveras med jasminris samt srirachamajonnäs & kålsallad toppas med sesamfrön & koriander",
               "price": null
             },
             {
-              "name": "East Asia: “Chicken Basil, Lime & Curry” Wokad kyckling med grönsaker, thaibasilika, kokosmjölk, ingefära & limeblad med jasminris toppas med asiatisk plocksallad",
-              "price": null
-            },
-            {
-              "name": "East Asia: “Beef Basil, Lime & Curry” Wokad biff med grönsaker, thaibasilika, kokosmjölk, ingefära & limeblad med jasminris toppas med asiatisk plocksallad",
-              "price": null
-            },
-            {
-              "name": "East Asia: ”Veg Basil, Lime & Curry” Wokad tofu med grönsaker, thaibasilika, kokosmjölk, ingefära & limeblad med jasminris toppas med asiatisk plocksallad",
+              "name": "East Asia: Friterade Dumplins serveras med jasminris samt srirachamajonnäs & kålsallad toppas med sesamfrön & koriander",
               "price": null
             }
           ]
@@ -166,35 +91,31 @@
           "day": "Tisdag",
           "dishes": [
             {
-              "name": "Around the world: ”Jägarmacka” Nattbakat högrev på rostat surdegsbröd täcks av krämig svampsås serveras med svartpepparpommes",
+              "name": "Around the world: ”Christmas Smashed Burger” Högrevsburgare med pepperjackost, lök & baconchutney, saltgurka, krispsallad & hamburgerdressing i en potatobun serveras med pommes & Dip",
               "price": null
             },
             {
-              "name": "Green Kitchen: Vietnamesisk Bowl – Chilimarinerad kyckling serveras med ingefärsmarinerad rödkål, sesamsmaksatt quinoa, picklad morot, srirachadressing samt sojabönor toppas med koriander & sesamfrön",
+              "name": "Around the world: ”Crispy Halloumi Burger” Crispy Halloumi, saltgurka, krispsallad & hamburgerdressing i en potatobun serveras med pommes & Dip",
               "price": null
             },
             {
-              "name": "Green Kitchen: Vietnamesisk Vegetarisk Bowl – Chilimarinerad halloumi serveras med ingefärsmarinerad rödkål, sesamsmaksatt quinoa, picklad morot, srirachadressing samt sojabönor toppas med koriander & sesamfrön",
+              "name": "Green Kitchen: Koreansk Bowl – Chilikryddad kycklingfilé, picklad savoykål, kokt ägg, ris, plocksallad, limedressad morot toppas med kimchidressing, koriander och sesamfrön",
               "price": null
             },
             {
-              "name": "Cesarsallad – Kyckling, bacon, grana padano, sallad, gurka, tomat, lök, brödkrutonger samt cesardressing",
+              "name": "Green Kitchen: Koreansk Veg Bowl – Chilistekt halloumi, picklad savoykål, kokt ägg, ris, plocksallad, limedressad morot toppas med kimchidressing, koriander och sesamfrön",
               "price": null
             },
             {
-              "name": "Fish Market: Smörstekt fiskfilé serveras med tartarcrème samt rostad potatis toppas med rotfrukt & örtsallad",
+              "name": "Green Kitchen: Cesarsallad – Kyckling, bacon, grana padano, sallad, gurka, tomat, lök, brödkrutonger samt cesardressing",
+              "price": null
+            },
+            {
+              "name": "Fish Market: Smörstekt fisk serveras med pepparotscrème samt potatispuré & citron toppas med dillsallad",
               "price": null
             },
             {
               "name": "Butcher´s: Raggmunk Alt. Löksås & potatis serveras med stekt fläsk & rårörda lingon toppas med persilja",
-              "price": null
-            },
-            {
-              "name": "East Asia: Korean Chicken – Sesambakad kycklingfilé serveras med kimchisallad, srirachacrème, jasminris samt ingefärssås toppas med koriander & friterad purjolök",
-              "price": null
-            },
-            {
-              "name": "East Asia: Korean Veg – Crispy halloumi serveras med kimchisallad, srirachacrème, jasminris samt ingefärssås toppas med koriander & friterad purjolök",
               "price": null
             }
           ]
@@ -203,105 +124,15 @@
           "day": "Onsdag",
           "dishes": [
             {
-              "name": "Around the world: Klassisk lasagne på färsk pasta med nötfärs & mozzarella serveras med tomat & rödlökssallad toppas med rucola & grana padano",
+              "name": "Around the world: Schnitzel serveras med pommes och bearnaisesås toppas med örter",
               "price": null
             },
             {
-              "name": "Green Kitchen: Vietnamesisk Bowl – Chilimarinerad kyckling serveras med ingefärsmarinerad rödkål, sesamsmaksatt quinoa, picklad morot, srirachadressing samt sojabönor toppas med koriander & sesamfrön",
+              "name": "Around the world: Crispy Halloumi serveras med pommes och bearnaisesås toppas med örter",
               "price": null
             },
             {
-              "name": "Green Kitchen: Vietnamesisk Vegetarisk Bowl – Chilimarinerad halloumi serveras med ingefärsmarinerad rödkål, sesamsmaksatt quinoa, picklad morot, srirachadressing samt sojabönor toppas med koriander & sesamfrön",
-              "price": null
-            },
-            {
-              "name": "Cesarsallad – Kyckling, bacon, grana padano, sallad, gurka, tomat, lök, brödkrutonger samt cesardressing",
-              "price": null
-            },
-            {
-              "name": "Fish Market: Havets wallenbergare serveras med västkustcrème samt potatispuré, plocksallad & citron",
-              "price": null
-            },
-            {
-              "name": "Butcher´s: Schnitzel Onsdag – Klassisk schnitzel serveras med rödvinssky, kaprissmör samt rostad potatis och citron och smörslungade ärtor",
-              "price": null
-            },
-            {
-              "name": "East Asia: Soyaglacerad kycklinglårfilé serveras med dirty fries med chilicrème toppas med picklad chili och plocksallad",
-              "price": null
-            },
-            {
-              "name": "East Asia: Asiatiska bönbollar serveras med dirty fries med chilicrème toppas med picklad chili och plocksallad",
-              "price": null
-            }
-          ]
-        },
-        {
-          "day": "Torsdag",
-          "dishes": [
-            {
-              "name": "Around the world: Köttbulle Torsdag – Köttbullar serveras med potatispuré & krämig skogssvampsås smaksatt med whiskey toppas med svartvinbärsgelé samt persilja",
-              "price": null
-            },
-            {
-              "name": "Green Kitchen: Vietnamesisk Bowl – Chilimarinerad kyckling serveras med ingefärsmarinerad rödkål, sesamsmaksatt quinoa, picklad morot, srirachadressing samt sojabönor toppas med koriander & sesamfrön",
-              "price": null
-            },
-            {
-              "name": "Green Kitchen: Vietnamesisk Vegetarisk Bowl – Chilikryddade bönbollar serveras med ingefärsmarinerad rödkål, sesamsmaksatt quinoa, picklad morot, srirachadressing samt sojabönor toppas med koriander & sesamfrön",
-              "price": null
-            },
-            {
-              "name": "Cesarsallad – Kyckling, bacon, grana padano, sallad, gurka, tomat, lök, brödkrutonger samt cesardressing",
-              "price": null
-            },
-            {
-              "name": "Fish Market: Örtstekt fiskfilé serveras med pepparotscrème samt potatispuré samt citron toppas med örtsallad",
-              "price": null
-            },
-            {
-              "name": "Butcher´s: Kolgrillad högrevsbiff serveras med rödvinssky samt klyftpotatis toppas med chilibearnaisesås & örter",
-              "price": null
-            },
-            {
-              "name": "East Asia: ”Mango Chicken Baltik” – Indisk kycklinggryta med grädde, chili, koriander, citron och mango serveras med kardemmumakryddat basmatiris ”Serveras idag med nybakt naanbröd penslat med smör, chili och vitlök”",
-              "price": null
-            },
-            {
-              "name": "East Asia: ”Mango Vegetarian Baltik” – Indisk grönsaksgryta med grädde, chili, koriander, citron och mango serveras med kardemmumakryddat basmatiris ”Serveras idag med nybakt naanbröd penslat med smör, chili och vitlök”",
-              "price": null
-            }
-          ]
-        },
-        {
-          "day": "Fredag",
-          "dishes": [
-            {
-              "name": "Around the world: Fredags Grillen – Kolgrillad kycklingfilé serveras med soltorkad tomatsky samt krossad friterad potatis toppas med bearnaisesås & örtsallad",
-              "price": null
-            },
-            {
-              "name": "Green Kitchen: Vietnamesisk Bowl – Chilimarinerad kyckling serveras med ingefärsmarinerad rödkål, sesamsmaksatt quinoa, picklad morot, srirachadressing samt sojabönor toppas med koriander & sesamfrön",
-              "price": null
-            },
-            {
-              "name": "Green Kitchen: Vietnamesisk Vegetarisk Bowl – Chilikryddade bönbollar serveras med ingefärsmarinerad rödkål, sesamsmaksatt quinoa, picklad morot, srirachadressing samt sojabönor toppas med koriander & sesamfrön",
-              "price": null
-            },
-            {
-              "name": "Cesarsallad – Kyckling, bacon, grana padano, sallad, gurka, tomat, lök, brödkrutonger samt cesardressing",
-              "price": null
-            },
-            {
-              "name": "Fish Market: Färskostbakad fiskfilé serveras med krämig skaldjur & vårlöksrisotto toppas med grana padano & friterad palsternacka",
-              "price": null
-            },
-            {
-              "name": "Butcher´s: Super Cheese Burger – Högrevsburgare i potatobun toppad med peppar jack, cheddarost, råhyvlad silverlök & chilimajonnäs serveras med frasiga pommes & dipp",
-              "price": null
-            },
-            {
-              "name": "Butcher´s: Crispy Halloumi Burger – Krispig halloumi i potatobun med råhyvlad silverlök & chilimajonnäs serveras med frasiga pommes & dipp",
+              "name": "Fish Market: ”Fiskgryta Moqueca” Krämig fiskgryta med tomat, kokosmjölk, chili, lime samt räkor serveras med jasminris",
               "price": null
             }
           ]
@@ -313,113 +144,8 @@
       "area": "Platinan",
       "region": "platinan",
       "url": "https://www.poppels.se/citybryggeriet/lunch/",
-      "days": [
-        {
-          "day": "Måndag",
-          "dishes": [
-            {
-              "name": "Gnocchi: Kyckling, tomatsås, parmesan, tomatsallad",
-              "price": "145 kr"
-            },
-            {
-              "name": "Gnocchi: Rostad aubergine, tomatsås, parmesan, tomatsallad",
-              "price": "145 kr"
-            },
-            {
-              "name": "Veckans husman: Pannbiff med lök, Kokt potatis, löksky. lingon, saltgurka",
-              "price": "145 kr"
-            },
-            {
-              "name": "Veckans sallad: Falafel, Krämig sallad med äpple, selleri, havreris, krutonger",
-              "price": "145 kr"
-            }
-          ]
-        },
-        {
-          "day": "Tisdag",
-          "dishes": [
-            {
-              "name": "Laab på fläskfärs: Ris, gurksallad, misomajo",
-              "price": "145 kr"
-            },
-            {
-              "name": "Laab på vegetarisk färs: Ris, gurksallad, misomajo",
-              "price": "145 kr"
-            },
-            {
-              "name": "Veckans husman: Pannbiff med lök, Kokt potatis, löksky. lingon, saltgurka",
-              "price": "145 kr"
-            },
-            {
-              "name": "Veckans sallad: Falafel, Krämig sallad med äpple, selleri, havreris, krutonger",
-              "price": "145 kr"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Fish'n chips: Pommes, mushy peas, tartarsås, citron",
-              "price": "145 kr"
-            },
-            {
-              "name": "Celery'n chips: Pommes, mushy peas, tartarsås, citron",
-              "price": "145 kr"
-            },
-            {
-              "name": "Veckans husman: Pannbiff med lök, Kokt potatis, löksky. lingon, saltgurka",
-              "price": "145 kr"
-            },
-            {
-              "name": "Veckans sallad: Falafel, Krämig sallad med äpple, selleri, havreris, krutonger",
-              "price": "145 kr"
-            }
-          ]
-        },
-        {
-          "day": "Torsdag",
-          "dishes": [
-            {
-              "name": "Långbakad fläskkarré: Smörstompad poatis, rödvinssås, grönkål, betor",
-              "price": "145 kr"
-            },
-            {
-              "name": "Ostgratinerad portabello: Smörstompad potatis, rödvinssås, grönkål, betor",
-              "price": "145 kr"
-            },
-            {
-              "name": "Veckans husman: Pannbiff med lök, Kokt potatis, löksky. lingon, saltgurka",
-              "price": "145 kr"
-            },
-            {
-              "name": "Veckans sallad: Falafel, Krämig sallad med äpple, selleri, havreris, krutonger",
-              "price": "145 kr"
-            }
-          ]
-        },
-        {
-          "day": "Fredag",
-          "dishes": [
-            {
-              "name": "Carnitas på högrev: Ris, nachos, rostad majs, ost",
-              "price": "145 kr"
-            },
-            {
-              "name": "Carnitas på tempeh: Ris, nachos, rostad majs, ost",
-              "price": "145 kr"
-            },
-            {
-              "name": "Veckans husman: Pannbiff med lök, Kokt potatis, löksky. lingon, saltgurka",
-              "price": "145 kr"
-            },
-            {
-              "name": "Veckans sallad: Falafel, Krämig sallad med äpple, selleri, havreris, krutonger",
-              "price": "145 kr"
-            }
-          ]
-        }
-      ]
+      "days": [],
+      "error": "Source menu is for week 51, expected week 52"
     },
     {
       "name": "Monopolet",
@@ -431,15 +157,15 @@
           "day": "Måndag",
           "dishes": [
             {
-              "name": "Kött: Pulled Pork Sandwich / Bbqsås / Pommes / Aioli / Honungs Picklad Rödkålssallad",
+              "name": "Kött: Crispy Chicken Burger / Potatobun / Bbqsås / Krispsallad / Skivad Lök / Dressing / Chilidipp / Pommes",
               "price": "139 kr"
             },
             {
-              "name": "Fisk: Havets Wallenbergare på Öring / Lingon / Skirat Smör / Potatispure / Gröna Ärtor / Citron",
+              "name": "Fisk: Fisk & Skaldjursgryta / Krossad Potatis / Örtaioli / Fänkålssallad / Cheddargratinerad Krutong",
               "price": "139 kr"
             },
             {
-              "name": "Veg: Krispy Tofu Sandwich / Bbqsås / Pommes / Aioli / Honungs Picklad Rödkålssallad",
+              "name": "Veg: Crispy Halloumi Burger / Potatobun / Bbqsås / Krispsallad kivad Lök / Dressing / Chilidipp / Pommes/ S",
               "price": "139 kr"
             }
           ]
@@ -448,58 +174,15 @@
           "day": "Tisdag",
           "dishes": [
             {
-              "name": "Kött: Rostad Kycklingfilé / Krämig Svamprisotto / Kantarellsky / Picklad Rödlök & Grönkål",
+              "name": "Kött: Helstekt Gödkalv Tri Tip / Kantarell Smörsås / Stuvad Potatis / Örtslungade Grönsaker",
               "price": "139 kr"
             },
             {
-              "name": "Fisk: Stekt Fångst / Potatispuré / Rostad Blomkål / Senapskräm / Citron",
+              "name": "Fisk: Laxfärserad Spätta / Potatispuré / Rom & Gräslökssås / Citruskrossade Ärtor / Örtvinigrette",
               "price": "139 kr"
             },
             {
-              "name": "Veg: Långbakad rotselleri, kött tillbehör",
-              "price": "139 kr"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Kött: Bacon Cheese Burgare / Högrev/ Egenbakat Hamburgebröd / Krsipsallad / Tomat / Hamburg dressing / Dirty Fries",
-              "price": "139 kr"
-            },
-            {
-              "name": "Fisk: Monopolets Fisk & Skaldjurssoppa / Aioli / Handskalade Räkor / Krutonger / Färska Örter",
-              "price": "139 kr"
-            },
-            {
-              "name": "Veg: Hallumi Burgare / Egenbakat Hamburgerbröd / Krsipsallad / Tomat / Hamburg dressing / Dirty Fries",
-              "price": "139 kr"
-            }
-          ]
-        },
-        {
-          "day": "Torsdag",
-          "dishes": [
-            {
-              "name": "Kött: Texas Chilli / Långbakad Kryddig Nötgryta / Fried Beans / Ris / Guacamole / Nachos / Koriander",
-              "price": "139 kr"
-            },
-            {
-              "name": "Fisk: Grillad Lax / Krämig Basilikasås / Ljummen Potatissallad med Grönsaker / Citron / Rostad Tomatvinägrett",
-              "price": "139 kr"
-            },
-            {
-              "name": "Veg: Grillad Bakad Spetskål / Krämig Basilikasås / Ljummen Potatissallad med Grönsaker / Citron / Rostad Tomatvinägrett",
-              "price": "139 kr"
-            }
-          ]
-        },
-        {
-          "day": "Fredag",
-          "dishes": [
-            {
-              "name": "Monopolets härlig Pizza och Taco Buffé",
+              "name": "Veg: Vegetarisk Grönsakspaj / Grönkålsallad med Syrade Grönsaker / Ört Créme fraiche",
               "price": "139 kr"
             }
           ]
@@ -511,137 +194,8 @@
       "area": "Platinan",
       "region": "platinan",
       "url": "https://www.delissimo.se",
-      "days": [
-        {
-          "day": "Måndag",
-          "dishes": [
-            {
-              "name": "Kött: Kalvgryta med pepparrot, grädde, rotfrukter & kokt potatis.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Fågel: Kycklingspätt med currysås, basmatiris & vitlöksyoghurt.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Pasta pesce: Tärnad laxfilé i vitvinssås med spenat, vitlök, gräslök & parmesan.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veckans pizza - salame: Frasig surdegspizza med mozzarella fior di latte & Salami Milano. Toppas med färsk ruccola & parmesan.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veckans caesarsallad: Ugnsbakad kycklingfilé, hickoryrökt bacon, örtiga krutonger & romansallad. Toppas med ruccola & parmesan. Serveras med caesarsås vid sidan.",
-              "price": "149 kr"
-            }
-          ]
-        },
-        {
-          "day": "Tisdag",
-          "dishes": [
-            {
-              "name": "Kött: Husets pannbiff med stekt lök, gräddsås, potatismos, rårörda lingon & inlagd gurka.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Fisk: Gratinerad kummelfilé med hummersås, kräftstjärtar & kokt potatis.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Fågel: Bao buns med kyckling, rödkål chilimajonäs, sötpommes, inlagd gurka & koriander.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Pasta scampi: Vitlök samt chilifrästa scampi i örtig tomatsås & parmesan.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veckans pizza - salame: Frasig surdegspizza med mozzarella fior di latte & Salami Milano. Toppas med färsk ruccola & parmesan.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veckans caesarsallad: Ugnsbakad kycklingfilé, hickoryrökt bacon, örtiga krutonger & romansallad. Toppas med ruccola & parmesan. Serveras med caesarsås vid sidan.",
-              "price": "149 kr"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Julbricka: Köttbullar - Prinskorv - Revbensspjäll - Rödkål - Potatis - Rödbetssallad - Julskinka - Jansonsfrestelse",
-              "price": "159 kr"
-            },
-            {
-              "name": "Fågel: Grillad kycklingöverlår med ajvargräddsås & bulgur.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Fisk: Friterad koljafile med remouladsås & potatismos.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Pasta bianco: Delissimos signaturpasta; Stekt oxfilé, champinjoner & rödlök i svampsås med vit tryffelolja & parmesan.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veckans pizza - salame: Frasig surdegspizza med mozzarella fior di latte & Salami Milano. Toppas med färsk ruccola & parmesan.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veckans caesarsallad: Ugnsbakad kycklingfilé, hickoryrökt bacon, örtiga krutonger & romansallad. Toppas med ruccola & parmesan. Serveras med caesarsås vid sidan.",
-              "price": "149 kr"
-            }
-          ]
-        },
-        {
-          "day": "Torsdag",
-          "dishes": [
-            {
-              "name": "Kött: Kalv Wallenbergare med brynt smör, potatismos, gröna ärtor & rårörda lingon.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Fisk: Fisksauté med krämig saffranssås, rotfrukter & basmatiris.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Pasta verde: Stekt kycklingfilé & cocktailtomater i basilikasås med parmesan.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veckans pizza - salame: Frasig surdegspizza med mozzarella fior di latte & Salami Milano. Toppas med färsk ruccola & parmesan.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veckans caesarsallad: Ugnsbakad kycklingfilé, hickoryrökt bacon, örtiga krutonger & romansallad. Toppas med ruccola & parmesan. Serveras med caesarsås vid sidan.",
-              "price": "149 kr"
-            }
-          ]
-        },
-        {
-          "day": "Fredag",
-          "dishes": [
-            {
-              "name": "Grillad Ryggbiff med chilibernaise, rostad potatis & haricot verts",
-              "price": "159 kr"
-            },
-            {
-              "name": "Pasta nonna: Italienska köttbullar i tomatsås med örter, parmesan & färsk spaghetti.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veckans pizza - salame: Frasig surdegspizza med mozzarella fior di latte & Salami Milano. Toppas med färsk ruccola & parmesan.",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veckans caesarsallad: Ugnsbakad kycklingfilé, hickoryrökt bacon, örtiga krutonger & romansallad. Toppas med ruccola & parmesan. Serveras med caesarsås vid sidan.",
-              "price": "149 kr"
-            }
-          ]
-        }
-      ]
+      "days": [],
+      "error": "No PDF link found matching ['centralen', 'platinan'] on https://www.delissimo.se"
     },
     {
       "name": "Carotte",
@@ -653,16 +207,16 @@
           "day": "Måndag",
           "dishes": [
             {
-              "name": "Kött: Bourbon-glacerad fläskkarré med potatisgratäng, rödvinssky, ljummen rödkål och friterad grönkål",
+              "name": "Kött: Köttbullar med potatispuré, rårörda lingon, picklad gurka och persilja",
               "price": "149 kr"
             },
             {
-              "name": "Fisk: Cajunlax med rostad kulpotatis, citronsmörsås, rödbeta, spenat och dill",
+              "name": "Veg: Indisk garam masala med halloumi, kikärtor, linser, basmatiris och koriander",
               "price": "149 kr"
             },
             {
-              "name": "Veg: Indisk garam masala med halloumi, linser, kikärtor, basmatiris och koriander",
-              "price": "149 kr"
+              "name": "Miso- och grönsakssoppa, serveras med kökets val av bröd",
+              "price": "115 kr"
             }
           ]
         },
@@ -670,67 +224,16 @@
           "day": "Tisdag",
           "dishes": [
             {
-              "name": "Kött: Meatloaf med potatispuré, gravy, haricots verts och ruccola",
+              "name": "Kött: Pytt i panna med ägg, inlagda rödbetor, saltgurka och persilja",
               "price": "149 kr"
             },
             {
-              "name": "Fisk: Pocherad dagens fångst med dillslungad potatis, Sandefjordssås, tångkaviar, fänkål och gräslök",
+              "name": "Veg: Fylld paprika med fetaost och vegofärs, rostad potatis, tomatsås och ruccola",
               "price": "149 kr"
             },
             {
-              "name": "Veg: Rostad blomkål med dillslungad potatis, Sandefjordssås, tångkaviar, fänkål och gräslök",
-              "price": "149 kr"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Kött: Chicken à la Carotte med dirty fries, BBQ-sås, picklad slaw och ruccola",
-              "price": "149 kr"
-            },
-            {
-              "name": "Fisk: Havets wallenbergare med potatispuré, skirat smör med räkor, ärtor, dill och citron",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veg: Panerad aubergine med parmesan, dirty fries, BBQ-sås, picklad slaw och ruccola",
-              "price": "149 kr"
-            }
-          ]
-        },
-        {
-          "day": "Torsdag",
-          "dishes": [
-            {
-              "name": "Kött: Philly cheese steak med parmesanslungad potatiskross, briochebröd, cheddarsås, paprika, lök och gräslök",
-              "price": "149 kr"
-            },
-            {
-              "name": "Fisk: Halstrad dagens fångst med dillslungad potatis, miso-beurre blanc, rädisa, sockerärtor och dillolja",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veg: Philly cheese steak med portabello, parmesanslungad potatiskross, briochebröd, cheddarsås, paprika, lök och gräslök",
-              "price": "149 kr"
-            }
-          ]
-        },
-        {
-          "day": "Fredag",
-          "dishes": [
-            {
-              "name": "Kött: Honey sweet ribs med rostad klyftpotatis, coleslaw, aioli, nachos och saltgurka",
-              "price": "149 kr"
-            },
-            {
-              "name": "Fisk: Bakad dagens fångst med potatisstomp, pepparrotskräm, skirat smör, rädisa, morot och dill",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veg: Mac and cheese med stekt svamp, karamelliserad lök, rostad lök och persilja",
-              "price": "149 kr"
+              "name": "Miso- och grönsakssoppa, serveras med kökets val av bröd",
+              "price": "115 kr"
             }
           ]
         }
@@ -741,157 +244,17 @@
       "area": "Platinan",
       "region": "platinan",
       "url": "https://www.k17kitchen.se/lunch/",
-      "days": [
-        {
-          "day": "Måndag",
-          "dishes": [
-            {
-              "name": "Fläskschnitzel, svampsås, rosmarindoftande potatis, bakade tomater",
-              "price": "144 kr"
-            },
-            {
-              "name": "Pocherad kolja serveras med musselsås, potatispuré och sockerärtor",
-              "price": "144 kr"
-            },
-            {
-              "name": "Vegetarisk lasagne fylld med belugalinser och soltorkade tomater serveras med Grana Padano och stekta primörer",
-              "price": "144 kr"
-            }
-          ]
-        },
-        {
-          "day": "Tisdag",
-          "dishes": [
-            {
-              "name": "Grillad pluma, potatisgratäng, grönpepparsås, sockerärtor",
-              "price": "144 kr"
-            },
-            {
-              "name": "Filodegsknyten fyllda med räkor, lax och örtig färskost med saffransaioli och örtpotatis",
-              "price": "144 kr"
-            },
-            {
-              "name": "Stekt gnocchi serveras med kryddig tomatsås och rostad pumpa",
-              "price": "144 kr"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Nötfärsbiffar, rödvinssky, potatispuré, kål, lingon",
-              "price": "144 kr"
-            },
-            {
-              "name": "Panerad fisk, dillstuvad potatis, räkor, örter",
-              "price": "144 kr"
-            },
-            {
-              "name": "Bakad pumpa, lagrad ost, potatispuré, kål, lingon",
-              "price": "144 kr"
-            }
-          ]
-        },
-        {
-          "day": "Torsdag",
-          "dishes": [
-            {
-              "name": "Ärtsoppa med eller utan fläskkorv, pannkakor med sylt & grädde",
-              "price": "144 kr"
-            },
-            {
-              "name": "Gulaschsoppa serveras med pannkakor, sylt & grädde",
-              "price": "144 kr"
-            },
-            {
-              "name": "Sesambakad lax, limedoftande ris, sesammajonnäs, pak choi, koriandersallad",
-              "price": "144 kr"
-            }
-          ]
-        },
-        {
-          "day": "Fredag",
-          "dishes": [
-            {
-              "name": "Pankopanerad kyckling, nyfriterade pommes, sesamcoleslaw, koreansk ketchup",
-              "price": "144 kr"
-            },
-            {
-              "name": "Fisk- och skaldjurssoppa serveras med musslor, räkor, örtaioli samt smördegspinnar",
-              "price": "144 kr"
-            },
-            {
-              "name": "Pasta fylld med ricotta och spenat serveras med krämig svampsås med smak av tryffel",
-              "price": "144 kr"
-            }
-          ]
-        }
-      ]
+      "days": [],
+      "error": "Source menu is for week 51, expected week 52"
     },
     {
       "name": "Ahlströms Konditori",
       "area": "Platinan",
       "region": "platinan",
       "url": "https://ahlstromskonditori.se/",
-      "days": [
-        {
-          "day": "Måndag",
-          "dishes": [
-            {
-              "name": "Veckans soppa: En härlig soppa på potatis och broccoli med ädelost och valnötter vid sidan om"
-            },
-            {
-              "name": "Veckans varma: Grillad Levain med portabellosvamp och gruyère ost serveras med sidosallad och tryffelcreme"
-            }
-          ]
-        },
-        {
-          "day": "Tisdag",
-          "dishes": [
-            {
-              "name": "Veckans soppa: En härlig soppa på potatis och broccoli med ädelost och valnötter vid sidan om"
-            },
-            {
-              "name": "Veckans varma: Grillad Levain med portabellosvamp och gruyère ost serveras med sidosallad och tryffelcreme"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Veckans soppa: En härlig soppa på potatis och broccoli med ädelost och valnötter vid sidan om"
-            },
-            {
-              "name": "Veckans varma: Grillad Levain med portabellosvamp och gruyère ost serveras med sidosallad och tryffelcreme"
-            }
-          ]
-        },
-        {
-          "day": "Torsdag",
-          "dishes": [
-            {
-              "name": "Veckans soppa: En härlig soppa på potatis och broccoli med ädelost och valnötter vid sidan om"
-            },
-            {
-              "name": "Veckans varma: Grillad Levain med portabellosvamp och gruyère ost serveras med sidosallad och tryffelcreme"
-            }
-          ]
-        },
-        {
-          "day": "Fredag",
-          "dishes": [
-            {
-              "name": "Veckans soppa: En härlig soppa på potatis och broccoli med ädelost och valnötter vid sidan om"
-            },
-            {
-              "name": "Veckans varma: Grillad Levain med portabellosvamp och gruyère ost serveras med sidosallad och tryffelcreme"
-            }
-          ]
-        }
-      ],
-      "manual": true
+      "days": [],
+      "manual": true,
+      "not_published": true
     }
   ]
 }
