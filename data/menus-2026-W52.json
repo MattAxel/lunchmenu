@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "generated": "2026-12-21T13:40:11",
+  "generated": "2026-12-21T14:31:53",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -1134,8 +1134,7 @@
       "region": "torslanda",
       "url": "https://www.facebook.com/sockermajas/",
       "days": [],
-      "error": "Ingen LUNCHMENY V.52 publicerad än (2 senaste bildinlägg kontrollerade)",
-      "not_published": true
+      "error": "Could not read any post images from https://www.facebook.com/sockermajas/"
     },
     {
       "name": "Poppels Citybryggeriet",
