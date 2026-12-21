@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "generated": "2026-12-21T10:28:37",
+  "generated": "2026-12-21T11:49:48",
   "restaurants": [
     {
       "name": "Björkmans Skafferi",
@@ -224,14 +224,6 @@
       ]
     },
     {
-      "name": "Poppels Citybryggeriet",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://www.poppels.se/citybryggeriet/lunch/",
-      "days": [],
-      "error": "Source menu is for week 51, expected week 52"
-    },
-    {
       "name": "Delissimo",
       "area": "Platinan",
       "region": "platinan",
@@ -315,14 +307,6 @@
       ]
     },
     {
-      "name": "K17 Kitchen",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://www.k17kitchen.se/lunch/",
-      "days": [],
-      "error": "Source menu is for week 51, expected week 52"
-    },
-    {
       "name": "Ahlströms Konditori",
       "area": "Platinan",
       "region": "platinan",
@@ -363,6 +347,22 @@
         }
       ],
       "manual": true
+    },
+    {
+      "name": "Poppels Citybryggeriet",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://www.poppels.se/citybryggeriet/lunch/",
+      "days": [],
+      "error": "Source menu is for week 51, expected week 52"
+    },
+    {
+      "name": "K17 Kitchen",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://www.k17kitchen.se/lunch/",
+      "days": [],
+      "error": "Source menu is for week 51, expected week 52"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "generated": "2026-12-21T10:28:37",
+  "generated": "2026-12-21T11:49:48",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -996,31 +996,6 @@
       ]
     },
     {
-      "name": "Bryggan",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
-      "days": [],
-      "error": "Menu image is for week 51 (alt='Meny v.51', file='Bryggan A4.jpg'), expected week 52"
-    },
-    {
-      "name": "Sockermajas",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.facebook.com/sockermajas/",
-      "days": [],
-      "error": "Ingen LUNCHMENY V.52 publicerad än (1 senaste bildinlägg kontrollerade)",
-      "not_published": true
-    },
-    {
-      "name": "Poppels Citybryggeriet",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://www.poppels.se/citybryggeriet/lunch/",
-      "days": [],
-      "error": "Source menu is for week 51, expected week 52"
-    },
-    {
       "name": "Delissimo",
       "area": "Platinan",
       "region": "platinan",
@@ -1104,14 +1079,6 @@
       ]
     },
     {
-      "name": "K17 Kitchen",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://www.k17kitchen.se/lunch/",
-      "days": [],
-      "error": "Source menu is for week 51, expected week 52"
-    },
-    {
       "name": "Ahlströms Konditori",
       "area": "Platinan",
       "region": "platinan",
@@ -1152,6 +1119,39 @@
         }
       ],
       "manual": true
+    },
+    {
+      "name": "Bryggan",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
+      "days": [],
+      "error": "Menu image is for week 51 (alt='Meny v.51', file='Bryggan A4.jpg'), expected week 52"
+    },
+    {
+      "name": "Sockermajas",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.facebook.com/sockermajas/",
+      "days": [],
+      "error": "Ingen LUNCHMENY V.52 publicerad än (1 senaste bildinlägg kontrollerade)",
+      "not_published": true
+    },
+    {
+      "name": "Poppels Citybryggeriet",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://www.poppels.se/citybryggeriet/lunch/",
+      "days": [],
+      "error": "Source menu is for week 51, expected week 52"
+    },
+    {
+      "name": "K17 Kitchen",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://www.k17kitchen.se/lunch/",
+      "days": [],
+      "error": "Source menu is for week 51, expected week 52"
     }
   ]
 }
