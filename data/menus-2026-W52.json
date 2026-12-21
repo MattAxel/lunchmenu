@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "generated": "2026-12-21T18:54:04",
+  "generated": "2026-12-21T23:17:20",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -1126,7 +1126,7 @@
       "region": "torslanda",
       "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
       "days": [],
-      "error": "Menu image is for week 51 (alt='Meny v.51', file='Bryggan A4.jpg'), expected week 52"
+      "error": "HTTP 403 from https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/ (Access Denied)"
     },
     {
       "name": "Sockermajas",
@@ -1134,7 +1134,8 @@
       "region": "torslanda",
       "url": "https://www.facebook.com/sockermajas/",
       "days": [],
-      "error": "Could not read any post images from https://www.facebook.com/sockermajas/"
+      "error": "Ingen LUNCHMENY V.52 publicerad än (2 senaste bildinlägg kontrollerade)",
+      "not_published": true
     },
     {
       "name": "Poppels Citybryggeriet",
@@ -1142,7 +1143,7 @@
       "region": "platinan",
       "url": "https://www.poppels.se/citybryggeriet/lunch/",
       "days": [],
-      "error": "No week number found in source (expected week 52)"
+      "error": "Source menu is for week 51, expected week 52"
     },
     {
       "name": "K17 Kitchen",
