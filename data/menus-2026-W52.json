@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "generated": "2026-12-21T08:22:22",
+  "generated": "2026-12-21T09:44:51",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -106,14 +106,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "Bryggan",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
-      "days": [],
-      "error": "Menu image is for week 51 (alt='Meny v.51', file='Bryggan A4.jpg'), expected week 52"
     },
     {
       "name": "Masala Corner",
@@ -643,15 +635,6 @@
       ]
     },
     {
-      "name": "Sockermajas",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.facebook.com/sockermajas/",
-      "days": [],
-      "error": "Ingen LUNCHMENY V.52 publicerad än (1 senaste bildinlägg kontrollerade)",
-      "not_published": true
-    },
-    {
       "name": "Kalimera",
       "area": "Amhult",
       "region": "torslanda",
@@ -929,14 +912,6 @@
       ]
     },
     {
-      "name": "Poppels Citybryggeriet",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://www.poppels.se/citybryggeriet/lunch/",
-      "days": [],
-      "error": "Source menu is for week 51, expected week 52"
-    },
-    {
       "name": "Monopolet",
       "area": "Platinan",
       "region": "platinan",
@@ -979,14 +954,6 @@
       ]
     },
     {
-      "name": "Delissimo",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://www.delissimo.se",
-      "days": [],
-      "error": "No PDF link found matching ['centralen', 'platinan'] on https://www.delissimo.se"
-    },
-    {
       "name": "Carotte",
       "area": "Platinan",
       "region": "platinan",
@@ -1023,6 +990,114 @@
             {
               "name": "Miso- och grönsakssoppa, serveras med kökets val av bröd",
               "price": "115 kr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bryggan",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
+      "days": [],
+      "error": "Menu image is for week 51 (alt='Meny v.51', file='Bryggan A4.jpg'), expected week 52"
+    },
+    {
+      "name": "Sockermajas",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.facebook.com/sockermajas/",
+      "days": [],
+      "error": "Ingen LUNCHMENY V.52 publicerad än (1 senaste bildinlägg kontrollerade)",
+      "not_published": true
+    },
+    {
+      "name": "Poppels Citybryggeriet",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://www.poppels.se/citybryggeriet/lunch/",
+      "days": [],
+      "error": "Source menu is for week 51, expected week 52"
+    },
+    {
+      "name": "Delissimo",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://www.delissimo.se",
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Julbricka: Köttbullar - Prinskorv - Julskinka - Rödbetssallad - Senapssill - Jonsons frestelse - Julkorv",
+              "price": "149 kr"
+            },
+            {
+              "name": "Fågel: Ugnsbakad kalkonbröstfilé med gräddig tomatpesto-sås & rostad potatis.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Pasta vegetale: Grillade samt vitlöksstekta grönsaker (Auberginer, Zucchini & Paprika) i örtig tomatsås. Toppas med fårost.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Veckans pizza - Formaggio bianca: Frasig surdegspizza med Creme fraîche, mozzarella fior di latte, chevré-ost & brieost. Toppas med färsk ruccola & parmesan.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Veckans caesarsallad: Ugnsbakad kycklingfilé, hickoryrökt bacon, örtiga krutonger & romansallad. Toppas med ruccola & parmesan. Serveras med caesarsås vid sidan.",
+              "price": "149 kr"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Kött: Kalvjärpar med gräddsås med potatismos, rårörda lingon & inlagd gurka.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Fågel: Hemlagad kycklingschnitzel med bearnaisesås, citron & kapris. Serveras med friterad fries.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Fisk: Rågpanerad strömmingfilé. Med skirat smör, potatismos & skagenröra.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Pasta carbonara: Vitlöksstekt bacon i parmesansås med nymalen svartpeppar. Serveras med färsk spaghetti.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Veckans pizza - Formaggio bianca: Frasig surdegspizza med Creme fraîche, mozzarella fior di latte, chevré-ost & brieost. Toppas med färsk ruccola & parmesan.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Veckans caesarsallad: Ugnsbakad kycklingfilé, hickoryrökt bacon, örtiga krutonger & romansallad. Toppas med ruccola & parmesan. Serveras med caesarsås vid sidan.",
+              "price": "149 kr"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Grillmix: Grillad lammkotlett, kalvchorizo & lammfärsbiffar. Serveras med chilimajo, BBQ-sås & klyftpotatis.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Lasagne alforno: Husets lasagne med bolognese av nöt, tomatsås & bechamelsås. Serveras med färsk ruccola & parmesan.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Veckans pizza - Formaggio bianca: Frasig surdegspizza med Creme fraîche, mozzarella fior di latte, chevré-ost & brieost. Toppas med färsk ruccola & parmesan.",
+              "price": "149 kr"
+            },
+            {
+              "name": "Veckans caesarsallad: Ugnsbakad kycklingfilé, hickoryrökt bacon, örtiga krutonger & romansallad. Toppas med ruccola & parmesan. Serveras med caesarsås vid sidan.",
+              "price": "149 kr"
             }
           ]
         }
