@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "generated": "2026-12-21T23:17:20",
+  "generated": "2026-12-22T14:53:17",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -1126,7 +1126,7 @@
       "region": "torslanda",
       "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
       "days": [],
-      "error": "HTTP 403 from https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/ (Access Denied)"
+      "error": "Menu image is for week 51 (alt='Meny v.51', file='Bryggan A4.jpg'), expected week 52"
     },
     {
       "name": "Sockermajas",
