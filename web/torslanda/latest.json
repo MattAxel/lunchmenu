@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "generated": "2026-12-28T09:32:01",
+  "generated": "2026-12-28T10:37:21",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -294,109 +294,6 @@
             {
               "name": "Veckans vegetarisk: 10-Crispy vegetarian spring rolls med ris, sweet chilisås och bland färsk sallad",
               "price": "120 kr"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Tilda & Josper",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://tildajosper.se/lunch",
-      "days": [
-        {
-          "day": "Måndag",
-          "dishes": [
-            {
-              "name": "Fetaostfärsbiff med gräddsås, lingonsylt, potatismos",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veckans pasta: Tortellini med krämig sås, broccoli, bacon, rivenn ost",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veckans sallad: Ceasarsallad med kyckling, bacon, krutonger, riven ost",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veckans fisk: Stekt laxfilé med dillstuvad potatis, citron",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veggie: Tortellini med krämig sås, svamp, broccoli, riven ost",
-              "price": "140 kr"
-            },
-            {
-              "name": "Veckans kött: Entrecote med bearnaisesås, pommes frites",
-              "price": "160 kr"
-            }
-          ]
-        },
-        {
-          "day": "Tisdag",
-          "dishes": [
-            {
-              "name": "Stekt fläsk med: A. Löksås och kokt potatis",
-              "price": "135 kr"
-            },
-            {
-              "name": "Stekt fläsk med: B. Husets raggmunkar och lingonsylt",
-              "price": "135 kr"
-            },
-            {
-              "name": "Stekt fläsk med: C. Bruna bönor och kokt potatis",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veckans pasta: Tortellini med krämig sås, broccoli, bacon, rivenn ost",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veckans sallad: Ceasarsallad med kyckling, bacon, krutonger, riven ost",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veckans fisk: Stekt laxfilé med dillstuvad potatis, citron",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veggie: Tortellini med krämig sås, svamp, broccoli, riven ost",
-              "price": "140 kr"
-            },
-            {
-              "name": "Veckans kött: Entrecote med bearnaisesås, pommes frites",
-              "price": "160 kr"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Schnitzel med stekt potatis, persiljesmör",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veckans pasta: Tortellini med krämig sås, broccoli, bacon, rivenn ost",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veckans sallad: Ceasarsallad med kyckling, bacon, krutonger, riven ost",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veckans fisk: Stekt laxfilé med dillstuvad potatis, citron",
-              "price": "135 kr"
-            },
-            {
-              "name": "Veggie: Tortellini med krämig sås, svamp, broccoli, riven ost",
-              "price": "140 kr"
-            },
-            {
-              "name": "Veckans kött: Entrecote med bearnaisesås, pommes frites",
-              "price": "160 kr"
             }
           ]
         }
@@ -703,13 +600,107 @@
       "error": "Menu image is for week 51 (alt='Meny v.51', file='Bryggan A4.jpg'), expected week 53"
     },
     {
+      "name": "Tilda & Josper",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://tildajosper.se/lunch",
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Nötfärsbiff med gräddsås, lingonsylt, potatismos",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans pasta: Pasta Carbonara med riven ost",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans sallad: Ceasarsallad med kyckling, bacon, krutonger, riven ost",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans fisk: Stekt panerad spättafile med skagenröra, kokt potatis",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans kött: Pepparstek med bearnaisesås, pommes frites",
+              "price": "160 kr"
+            },
+            {
+              "name": "Veggie: Halloumiburgare med chilimajo, sallad, tomat, picklad lök, aioli, pommes frites",
+              "price": "140 kr"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Stekt fläsk med: A. Löksås och kokt potatis B. Husets raggmunkar och lingonsylt C. Bruna bönor och kokt potatis",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans pasta: Pasta Carbonara med riven ost",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans sallad: Ceasarsallad med kyckling, bacon, krutonger, riven ost",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans fisk: Stekt panerad spättafile med skagenröra, kokt potatis",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans kött: Pepparstek med bearnaisesås, pommes frites",
+              "price": "160 kr"
+            },
+            {
+              "name": "Veggie: Halloumiburgare med chilimajo, sallad, tomat, picklad lök, aioli, pommes frites",
+              "price": "140 kr"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Schnitzel med stekt potatis, persiljesmör",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans pasta: Pasta Carbonara med riven ost",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans sallad: Ceasarsallad med kyckling, bacon, krutonger, riven ost",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans fisk: Stekt panerad spättafile med skagenröra, kokt potatis",
+              "price": "135 kr"
+            },
+            {
+              "name": "Veckans kött: Pepparstek med bearnaisesås, pommes frites",
+              "price": "160 kr"
+            },
+            {
+              "name": "Veggie: Halloumiburgare med chilimajo, sallad, tomat, picklad lök, aioli, pommes frites",
+              "price": "140 kr"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Sockermajas",
       "area": "Amhult",
       "region": "torslanda",
       "url": "https://www.facebook.com/sockermajas/",
       "days": [],
-      "error": "Ingen LUNCHMENY V.53 publicerad än (1 senaste bildinlägg kontrollerade)",
-      "not_published": true
+      "error": "Could not read any post images from https://www.facebook.com/sockermajas/"
     }
   ]
 }
