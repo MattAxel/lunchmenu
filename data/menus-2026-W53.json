@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "generated": "2026-12-28T12:31:52",
+  "generated": "2026-12-28T15:30:23",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -928,9 +928,42 @@
       "area": "Platinan",
       "region": "platinan",
       "url": "https://ahlstromskonditori.se/",
-      "days": [],
-      "manual": true,
-      "not_published": true
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: en krämig svampsoppa med surdegskrutonger och solrosfrön vid sidan om"
+            },
+            {
+              "name": "Veckans varma: Västerbotten paj och rökt lax paj"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: en krämig svampsoppa med surdegskrutonger och solrosfrön vid sidan om"
+            },
+            {
+              "name": "Veckans varma: Västerbotten paj och rökt lax paj"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: en krämig svampsoppa med surdegskrutonger och solrosfrön vid sidan om"
+            },
+            {
+              "name": "Veckans varma: Västerbotten paj och rökt lax paj"
+            }
+          ]
+        }
+      ],
+      "manual": true
     }
   ]
 }
