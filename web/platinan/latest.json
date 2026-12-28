@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "generated": "2026-12-28T08:25:32",
+  "generated": "2026-12-28T09:32:01",
   "restaurants": [
     {
       "name": "Björkmans Skafferi",
@@ -47,22 +47,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "Pagoden",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://pagoden.se/",
-      "days": [],
-      "error": "No menu days extracted from source"
-    },
-    {
-      "name": "Poppels Citybryggeriet",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://www.poppels.se/citybryggeriet/lunch/",
-      "days": [],
-      "error": "Source menu is for week 51, expected week 53"
     },
     {
       "name": "Monopolet",
@@ -205,6 +189,22 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Pagoden",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://pagoden.se/",
+      "days": [],
+      "error": "No menu days extracted from source"
+    },
+    {
+      "name": "Poppels Citybryggeriet",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://www.poppels.se/citybryggeriet/lunch/",
+      "days": [],
+      "error": "HTTP 403 from https://www.canva.com/design/DAFJA8wNZsw/view (Just a moment...)"
     },
     {
       "name": "Carotte",
