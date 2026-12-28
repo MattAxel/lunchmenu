@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "generated": "2026-12-28T13:36:10",
+  "generated": "2026-12-28T14:35:42",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -930,8 +930,7 @@
       "region": "torslanda",
       "url": "https://www.facebook.com/sockermajas/",
       "days": [],
-      "error": "Ingen LUNCHMENY V.53 publicerad än (1 senaste bildinlägg kontrollerade)",
-      "not_published": true
+      "error": "Could not read any post images from https://www.facebook.com/sockermajas/"
     },
     {
       "name": "Pagoden",
@@ -947,7 +946,7 @@
       "region": "platinan",
       "url": "https://www.poppels.se/citybryggeriet/lunch/",
       "days": [],
-      "error": "Source menu is for week 51, expected week 53"
+      "error": "HTTP 403 from https://www.canva.com/design/DAFJA8wNZsw/view (Just a moment...)"
     },
     {
       "name": "Carotte",
