@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "generated": "2026-12-28T15:30:23",
+  "generated": "2026-12-28T13:36:10",
   "restaurants": [
     {
       "name": "Björkmans Skafferi",
@@ -191,38 +191,6 @@
       ]
     },
     {
-      "name": "Pagoden",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://pagoden.se/",
-      "days": [],
-      "error": "No menu days extracted from source"
-    },
-    {
-      "name": "Poppels Citybryggeriet",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://www.poppels.se/citybryggeriet/lunch/",
-      "days": [],
-      "error": "Source menu is for week 51, expected week 53"
-    },
-    {
-      "name": "Carotte",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://carotte.se/restauranger/lappstiftet/dagens-lunch/",
-      "days": [],
-      "error": "Source menu is for week 1, expected week 53"
-    },
-    {
-      "name": "K17 Kitchen",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://www.k17kitchen.se/lunch/",
-      "days": [],
-      "error": "Source menu is for week 51, expected week 53"
-    },
-    {
       "name": "Ahlströms Konditori",
       "area": "Platinan",
       "region": "platinan",
@@ -263,6 +231,38 @@
         }
       ],
       "manual": true
+    },
+    {
+      "name": "Pagoden",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://pagoden.se/",
+      "days": [],
+      "error": "No menu days extracted from source"
+    },
+    {
+      "name": "Poppels Citybryggeriet",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://www.poppels.se/citybryggeriet/lunch/",
+      "days": [],
+      "error": "Source menu is for week 51, expected week 53"
+    },
+    {
+      "name": "Carotte",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://carotte.se/restauranger/lappstiftet/dagens-lunch/",
+      "days": [],
+      "error": "Source menu is for week 1, expected week 53"
+    },
+    {
+      "name": "K17 Kitchen",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://www.k17kitchen.se/lunch/",
+      "days": [],
+      "error": "Source menu is for week 51, expected week 53"
     }
   ]
 }

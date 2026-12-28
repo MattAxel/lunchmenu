@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "generated": "2026-12-28T15:30:23",
+  "generated": "2026-12-28T13:36:10",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -875,6 +875,48 @@
       ]
     },
     {
+      "name": "Ahlströms Konditori",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://ahlstromskonditori.se/",
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: en krämig svampsoppa med surdegskrutonger och solrosfrön vid sidan om"
+            },
+            {
+              "name": "Veckans varma: Västerbotten paj och rökt lax paj"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: en krämig svampsoppa med surdegskrutonger och solrosfrön vid sidan om"
+            },
+            {
+              "name": "Veckans varma: Västerbotten paj och rökt lax paj"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Veckans soppa: en krämig svampsoppa med surdegskrutonger och solrosfrön vid sidan om"
+            },
+            {
+              "name": "Veckans varma: Västerbotten paj och rökt lax paj"
+            }
+          ]
+        }
+      ],
+      "manual": true
+    },
+    {
       "name": "Bryggan",
       "area": "Amhult",
       "region": "torslanda",
@@ -922,48 +964,6 @@
       "url": "https://www.k17kitchen.se/lunch/",
       "days": [],
       "error": "Source menu is for week 51, expected week 53"
-    },
-    {
-      "name": "Ahlströms Konditori",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://ahlstromskonditori.se/",
-      "days": [
-        {
-          "day": "Måndag",
-          "dishes": [
-            {
-              "name": "Veckans soppa: en krämig svampsoppa med surdegskrutonger och solrosfrön vid sidan om"
-            },
-            {
-              "name": "Veckans varma: Västerbotten paj och rökt lax paj"
-            }
-          ]
-        },
-        {
-          "day": "Tisdag",
-          "dishes": [
-            {
-              "name": "Veckans soppa: en krämig svampsoppa med surdegskrutonger och solrosfrön vid sidan om"
-            },
-            {
-              "name": "Veckans varma: Västerbotten paj och rökt lax paj"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Veckans soppa: en krämig svampsoppa med surdegskrutonger och solrosfrön vid sidan om"
-            },
-            {
-              "name": "Veckans varma: Västerbotten paj och rökt lax paj"
-            }
-          ]
-        }
-      ],
-      "manual": true
     }
   ]
 }
