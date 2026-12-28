@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "generated": "2026-12-28T10:37:21",
+  "generated": "2026-12-28T11:35:07",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -780,14 +780,6 @@
       ]
     },
     {
-      "name": "Bryggan",
-      "area": "Amhult",
-      "region": "torslanda",
-      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
-      "days": [],
-      "error": "Menu image is for week 51 (alt='Meny v.51', file='Bryggan A4.jpg'), expected week 53"
-    },
-    {
       "name": "Tilda & Josper",
       "area": "Amhult",
       "region": "torslanda",
@@ -883,12 +875,21 @@
       ]
     },
     {
+      "name": "Bryggan",
+      "area": "Amhult",
+      "region": "torslanda",
+      "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
+      "days": [],
+      "error": "Menu image is for week 51 (alt='Meny v.51', file='Bryggan A4.jpg'), expected week 53"
+    },
+    {
       "name": "Sockermajas",
       "area": "Amhult",
       "region": "torslanda",
       "url": "https://www.facebook.com/sockermajas/",
       "days": [],
-      "error": "Could not read any post images from https://www.facebook.com/sockermajas/"
+      "error": "Ingen LUNCHMENY V.53 publicerad än (2 senaste bildinlägg kontrollerade)",
+      "not_published": true
     },
     {
       "name": "Pagoden",
