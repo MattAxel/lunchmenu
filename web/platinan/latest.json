@@ -1,6 +1,6 @@
 {
-  "week": "2026-W52",
-  "generated": "2026-12-22T14:53:17",
+  "week": "2026-W53",
+  "generated": "2026-12-28T08:25:32",
   "restaurants": [
     {
       "name": "Björkmans Skafferi",
@@ -53,91 +53,16 @@
       "area": "Platinan",
       "region": "platinan",
       "url": "https://pagoden.se/",
-      "days": [
-        {
-          "day": "Måndag",
-          "dishes": [
-            {
-              "name": "Green Kitchen: Koreansk Bowl – Chilikryddad kycklingfilé, picklad savoykål, kokt ägg, ris, plocksallad, limedressad morot toppas med kimchidressing, koriander och sesamfrön",
-              "price": null
-            },
-            {
-              "name": "Green Kitchen: Koreansk Veg Bowl – Chilistekt halloumi, picklad savoykål, kokt ägg, ris, plocksallad, limedressad morot toppas med kimchidressing, koriander och sesamfrön",
-              "price": null
-            },
-            {
-              "name": "Green Kitchen: Cesarsallad – Kyckling, bacon, grana padano, sallad, gurka, tomat, lök, brödkrutonger samt cesardressing",
-              "price": null
-            },
-            {
-              "name": "Fish Market: Havets wallenbergare serveras med skagencrème samt potatispuré toppas med dillsallad och citron",
-              "price": null
-            },
-            {
-              "name": "Butcher´s: Kolgrillad fläskytterfilé serveras med rödvinsky samt friterad klyftpotatis toppas med café de pariscrème & örtsallad",
-              "price": null
-            },
-            {
-              "name": "East Asia: Korean fried Chicken serveras med jasminris samt srirachamajonnäs & kålsallad toppas med sesamfrön & koriander",
-              "price": null
-            },
-            {
-              "name": "East Asia: Friterade Dumplins serveras med jasminris samt srirachamajonnäs & kålsallad toppas med sesamfrön & koriander",
-              "price": null
-            }
-          ]
-        },
-        {
-          "day": "Tisdag",
-          "dishes": [
-            {
-              "name": "Around the world: ”Christmas Smashed Burger” Högrevsburgare med pepperjackost, lök & baconchutney, saltgurka, krispsallad & hamburgerdressing i en potatobun serveras med pommes & Dip",
-              "price": null
-            },
-            {
-              "name": "Around the world: ”Crispy Halloumi Burger” Crispy Halloumi, saltgurka, krispsallad & hamburgerdressing i en potatobun serveras med pommes & Dip",
-              "price": null
-            },
-            {
-              "name": "Green Kitchen: Koreansk Bowl – Chilikryddad kycklingfilé, picklad savoykål, kokt ägg, ris, plocksallad, limedressad morot toppas med kimchidressing, koriander och sesamfrön",
-              "price": null
-            },
-            {
-              "name": "Green Kitchen: Koreansk Veg Bowl – Chilistekt halloumi, picklad savoykål, kokt ägg, ris, plocksallad, limedressad morot toppas med kimchidressing, koriander och sesamfrön",
-              "price": null
-            },
-            {
-              "name": "Green Kitchen: Cesarsallad – Kyckling, bacon, grana padano, sallad, gurka, tomat, lök, brödkrutonger samt cesardressing",
-              "price": null
-            },
-            {
-              "name": "Fish Market: Smörstekt fisk serveras med pepparotscrème samt potatispuré & citron toppas med dillsallad",
-              "price": null
-            },
-            {
-              "name": "Butcher´s: Raggmunk Alt. Löksås & potatis serveras med stekt fläsk & rårörda lingon toppas med persilja",
-              "price": null
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Around the world: Schnitzel serveras med pommes och bearnaisesås toppas med örter",
-              "price": null
-            },
-            {
-              "name": "Around the world: Crispy Halloumi serveras med pommes och bearnaisesås toppas med örter",
-              "price": null
-            },
-            {
-              "name": "Fish Market: ”Fiskgryta Moqueca” Krämig fiskgryta med tomat, kokosmjölk, chili, lime samt räkor serveras med jasminris",
-              "price": null
-            }
-          ]
-        }
-      ]
+      "days": [],
+      "error": "No menu days extracted from source"
+    },
+    {
+      "name": "Poppels Citybryggeriet",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://www.poppels.se/citybryggeriet/lunch/",
+      "days": [],
+      "error": "Source menu is for week 51, expected week 53"
     },
     {
       "name": "Monopolet",
@@ -149,15 +74,15 @@
           "day": "Måndag",
           "dishes": [
             {
-              "name": "Kött: Crispy Chicken Burger / Potatobun / Bbqsås / Krispsallad / Skivad Lök / Dressing / Chilidipp / Pommes",
+              "name": "Dagens kött: Kycklinggryta med Curry / Mango Chutney / Röd Paprika / Jasminris",
               "price": "139 kr"
             },
             {
-              "name": "Fisk: Fisk & Skaldjursgryta / Krossad Potatis / Örtaioli / Fänkålssallad / Cheddargratinerad Krutong",
+              "name": "Dagens fisk: Panerad Spätta / Dansk Remouladsås / Kokt Potatis / Örtsallad / Haricot Verts",
               "price": "139 kr"
             },
             {
-              "name": "Veg: Crispy Halloumi Burger / Potatobun / Bbqsås / Krispsallad kivad Lök / Dressing / Chilidipp / Pommes/ S",
+              "name": "Dagens veg: Friterad Halloumigryta med Curry / Mango Chutney / Röd Paprika / Jasminris",
               "price": "139 kr"
             }
           ]
@@ -166,58 +91,33 @@
           "day": "Tisdag",
           "dishes": [
             {
-              "name": "Kött: Helstekt Gödkalv Tri Tip / Kantarell Smörsås / Stuvad Potatis / Örtslungade Grönsaker",
+              "name": "Dagens kött: Schnitzel / Bearnaisesås / Rödvinssås / Stekt Potatis / Gröna Ärtor / Citron",
               "price": "139 kr"
             },
             {
-              "name": "Fisk: Laxfärserad Spätta / Potatispuré / Rom & Gräslökssås / Citruskrossade Ärtor / Örtvinigrette",
+              "name": "Dagens fisk: Krämig Fisksoppa / Vitlöksbröd / Aioli / Handskalade Räkor / Örter",
               "price": "139 kr"
             },
             {
-              "name": "Veg: Vegetarisk Grönsakspaj / Grönkålsallad med Syrade Grönsaker / Ört Créme fraiche",
+              "name": "Dagens veg: Friterad Rotselleribiff / Bearnaisesås / Stekt Potatis / Gröna ärtor / Citron",
               "price": "139 kr"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Carotte",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://carotte.se/restauranger/lappstiftet/dagens-lunch/",
-      "days": [
-        {
-          "day": "Måndag",
-          "dishes": [
-            {
-              "name": "Kött: Köttbullar med potatispuré, rårörda lingon, picklad gurka och persilja",
-              "price": "149 kr"
-            },
-            {
-              "name": "Veg: Indisk garam masala med halloumi, kikärtor, linser, basmatiris och koriander",
-              "price": "149 kr"
-            },
-            {
-              "name": "Miso- och grönsakssoppa, serveras med kökets val av bröd",
-              "price": "115 kr"
             }
           ]
         },
         {
-          "day": "Tisdag",
+          "day": "Onsdag",
           "dishes": [
             {
-              "name": "Kött: Pytt i panna med ägg, inlagda rödbetor, saltgurka och persilja",
-              "price": "149 kr"
+              "name": "Dagens kött: Pannbiff / Kokt Potatis / Stekt Lök / Saltgurka / Gräddsås",
+              "price": "139 kr"
             },
             {
-              "name": "Veg: Fylld paprika med fetaost och vegofärs, rostad potatis, tomatsås och ruccola",
-              "price": "149 kr"
+              "name": "Dagens fisk: Havets Wallenbergare / Potatismos / Skirat Smör / Dill / Ärtor / Citron",
+              "price": "139 kr"
             },
             {
-              "name": "Miso- och grönsakssoppa, serveras med kökets val av bröd",
-              "price": "115 kr"
+              "name": "Dagens veg: Sojafärs Wallenbergare / Potatismos / Skirat Smör / Dill / Ärtor / Citron",
+              "price": "139 kr"
             }
           ]
         }
@@ -307,54 +207,12 @@
       ]
     },
     {
-      "name": "Ahlströms Konditori",
+      "name": "Carotte",
       "area": "Platinan",
       "region": "platinan",
-      "url": "https://ahlstromskonditori.se/",
-      "days": [
-        {
-          "day": "Måndag",
-          "dishes": [
-            {
-              "name": "Veckans soppa: grön ärtsoppa"
-            },
-            {
-              "name": "Veckans varma: grillad levain med tomat och mozzarella"
-            }
-          ]
-        },
-        {
-          "day": "Tisdag",
-          "dishes": [
-            {
-              "name": "Veckans soppa: grön ärtsoppa"
-            },
-            {
-              "name": "Veckans varma: grillad levain med tomat och mozzarella"
-            }
-          ]
-        },
-        {
-          "day": "Onsdag",
-          "dishes": [
-            {
-              "name": "Veckans soppa: grön ärtsoppa"
-            },
-            {
-              "name": "Veckans varma: grillad levain med tomat och mozzarella"
-            }
-          ]
-        }
-      ],
-      "manual": true
-    },
-    {
-      "name": "Poppels Citybryggeriet",
-      "area": "Platinan",
-      "region": "platinan",
-      "url": "https://www.poppels.se/citybryggeriet/lunch/",
+      "url": "https://carotte.se/restauranger/lappstiftet/dagens-lunch/",
       "days": [],
-      "error": "Source menu is for week 51, expected week 52"
+      "error": "Source menu is for week 1, expected week 53"
     },
     {
       "name": "K17 Kitchen",
@@ -362,7 +220,16 @@
       "region": "platinan",
       "url": "https://www.k17kitchen.se/lunch/",
       "days": [],
-      "error": "Source menu is for week 51, expected week 52"
+      "error": "Source menu is for week 51, expected week 53"
+    },
+    {
+      "name": "Ahlströms Konditori",
+      "area": "Platinan",
+      "region": "platinan",
+      "url": "https://ahlstromskonditori.se/",
+      "days": [],
+      "manual": true,
+      "not_published": true
     }
   ]
 }
