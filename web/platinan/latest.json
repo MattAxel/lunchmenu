@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "generated": "2026-12-28T15:50:24",
+  "generated": "2026-12-28T20:03:08",
   "restaurants": [
     {
       "name": "Björkmans Skafferi",
@@ -246,7 +246,7 @@
       "region": "platinan",
       "url": "https://www.poppels.se/citybryggeriet/lunch/",
       "days": [],
-      "error": "No week number found in source (expected week 53)"
+      "error": "Source menu is for week 51, expected week 53"
     },
     {
       "name": "Carotte",
