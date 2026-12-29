@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "generated": "2026-12-28T20:03:08",
+  "generated": "2026-12-29T15:58:41",
   "restaurants": [
     {
       "name": "Golfkrogen",
@@ -691,8 +691,47 @@
       "area": "Amhult",
       "region": "torslanda",
       "url": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-torslanda-1003825/tjanster/cafe/",
-      "days": [],
-      "error": "Menu image is for week 51 (alt='Meny v.51', file='Bryggan A4.jpg'), expected week 53"
+      "days": [
+        {
+          "day": "Måndag",
+          "dishes": [
+            {
+              "name": "Kött: Jalapeno-/cheese korv, potatispure, gurkmayo, senap, rostadlök",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Havetswallenbergare, potatispure, bryntsmör, rårörda lingon, gröna ärter",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Tisdag",
+          "dishes": [
+            {
+              "name": "Kött: Lammgryta med tomat, grädde, chorizo, potatispure, chimichurri",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Mandelbakad sejfile, potatispure, vitvinsås, gräslök, räkor",
+              "price": "139 kr"
+            }
+          ]
+        },
+        {
+          "day": "Onsdag",
+          "dishes": [
+            {
+              "name": "Kött: Friterad fläskschnitzel , pommes frites, rödvinsås, kryddsmör, citron",
+              "price": "139 kr"
+            },
+            {
+              "name": "Fisk: Varmröktlax, hummerhollandaise, dillkoktpotatis, räkor, fänkål",
+              "price": "139 kr"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Sockermajas",
